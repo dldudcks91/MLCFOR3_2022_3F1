@@ -1,0 +1,17 @@
+﻿index,texteng,textkor
+0,Thank you for playing.,플레이 해주셔서 감사합니다.
+1,Thank you for playing.,플레이 해주셔서 감사합니다.
+2,Thank you for playing.,플레이 해주셔서 감사합니다.
+3,Thank you for playing.,플레이 해주셔서 감사합니다.
+4,Thank you for playing.,플레이 해주셔서 감사합니다.
+5,Thank you for playing.,플레이 해주셔서 감사합니다.
+6,Thank you for playing.,플레이 해주셔서 감사합니다.
+7,Thank you for playing.,플레이 해주셔서 감사합니다.
+8,Thank you for playing.,플레이 해주셔서 감사합니다.
+9,Thank you for playing.,플레이 해주셔서 감사합니다.
+10,Thank you for playing.,플레이 해주셔서 감사합니다.
+11,Thank you for playing.,플레이 해주셔서 감사합니다.
+12,Thank you for playing.,플레이 해주셔서 감사합니다.
+13,Thank you for playing.,플레이 해주셔서 감사합니다.
+14,Thank you for playing.,플레이 해주셔서 감사합니다.
+15,Thank you for playing.,플레이 해주셔서 감사합니다.

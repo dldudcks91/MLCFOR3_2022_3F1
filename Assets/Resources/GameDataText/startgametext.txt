@@ -1,0 +1,8 @@
+﻿index,texteng,textkor
+0,are you ready?,준비 되었나요?
+1,are you sure,확실합니까?
+2,better late than never,안 하느니 늦게 하는게 낫다
+3,good luck,행운을 빌어요
+4,hihihihihihihihihihi,히히히히히히히히히히
+5,nobodys perfect,그 누구도 완벽하지 않아
+6,whoda thunk it,누가 쳤냐

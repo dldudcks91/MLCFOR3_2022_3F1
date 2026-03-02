@@ -1,0 +1,17 @@
+info face="Curse Casual" size=128 bold=0 italic=0 charset="" unicode=1 stretchH=100 smooth=1 aa=1 padding=0,0,0,0 spacing=1,1 outline=0
+common lineHeight=128 base=106 scaleW=256 scaleH=256 pages=1 packed=0 alphaChnl=1 redChnl=0 greenChnl=0 blueChnl=0
+page id=0 file="qqqq_0.png"
+chars count=13
+char id=33   x=137   y=0     width=18    height=80    xoffset=2     yoffset=24    xadvance=23    page=0  chnl=15
+char id=44   x=211   y=80    width=18    height=35    xoffset=2     yoffset=88    xadvance=22    page=0  chnl=15
+char id=48   x=156   y=0     width=50    height=79    xoffset=2     yoffset=27    xadvance=54    page=0  chnl=15
+char id=49   x=184   y=80    width=26    height=79    xoffset=7     yoffset=26    xadvance=41    page=0  chnl=15
+char id=50   x=94    y=81    width=45    height=79    xoffset=2     yoffset=26    xadvance=49    page=0  chnl=15
+char id=51   x=50    y=163   width=46    height=78    xoffset=3     yoffset=28    xadvance=51    page=0  chnl=15
+char id=52   x=0     y=163   width=49    height=78    xoffset=2     yoffset=27    xadvance=53    page=0  chnl=15
+char id=53   x=207   y=0     width=47    height=79    xoffset=3     yoffset=26    xadvance=52    page=0  chnl=15
+char id=54   x=0     y=83    width=46    height=79    xoffset=2     yoffset=26    xadvance=50    page=0  chnl=15
+char id=55   x=140   y=81    width=43    height=79    xoffset=2     yoffset=26    xadvance=47    page=0  chnl=15
+char id=56   x=89    y=0     width=47    height=80    xoffset=2     yoffset=26    xadvance=51    page=0  chnl=15
+char id=57   x=47    y=83    width=46    height=79    xoffset=2     yoffset=26    xadvance=50    page=0  chnl=15
+char id=87   x=0     y=0     width=88    height=82    xoffset=-1    yoffset=25    xadvance=86    page=0  chnl=15

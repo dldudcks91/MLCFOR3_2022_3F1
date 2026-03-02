@@ -1,0 +1,801 @@
+﻿index,kor,eng,chi,zho,ita,spa,por,rus,ind,jpn,frm,gmh
+0,스테이지 모드,Stage Mode,闖關模式,闯关模式,livello,Etapa,Estágio,стадии,Stage,ステージ,Stage mode,Stage
+1,대전 모드,Rival Mode,交戰模式,交战模式,Un combttimento,Competición,Competição,состязание,Versus,対戦,Combat mode,Kampf
+2,무한 모드,Infinity Mode,無限模式,无限模式,infinita,Infinito,Infinito,бесконечно,Infinite,無限,Mode Infini,Grenzenlos
+3,My Little Chaser,My Little Chaser,My Little Chaser,My Little Chaser,Il Mio Piccolo Cercatore ,Mi Pequeño Cazador,Meu Pequeno Caçador,Мой Маленький Шалунишка,Pemburu Cilikku,マイリトルチェーサー,My Little Chaser,Mein kleiner Verfolger
+4,승률(%),Win Average(%),勝率(%),胜率(%),Probabilità(%),Probabilidad(%),Probabilidade(%),процент побед(%),Rasio Menang(%),勝率(%),Victoires(%),Gewinnprozentsatz(%)
+5,승리,Wins,勝利,胜利,Vittoria,Victorias totales,Vitórias totais,побед,Menang,勝利,Victoire,Siege
+6,연승,Consecutive wins,連勝,连胜,Vittorie Successive,Victorias consecutivas,Vitórias consecutivas,многократная победа,Menang Berturut-turut,連勝,Victoires successives,Siegesserie
+7,연패,Consecutive defeats,連敗,连败,Sconfitte successive,derrotas sucesivas,Derrotas sucessivas ‎,последовательное поражение,Kalah Berturut-turut,連敗,Défaites successives,Niederlagenserie
+8,상대 찾기,Search,尋找對手,寻找对手,Trovare,Buscar,Procurar,найти,Mencari ,相手を探す,Chercher,finden
+9,최고 점수,Highest records,最高分數,最高分数,Il punteggio più alto,Puntuación más alta,Pontuação mais alta,наивысший бал,Poin tertinggi,最高点数,Le meilleur score,höchste Punktzahl
+10,총 점수 ,Total points,總分數 ,总分数 ,Punteggio totale,Puntuación total,Pontuação total,кол-во баллов,Skor total,総点数,Score total,Gesamtpunkte
+11,시작,Start,開始,开始,Inizio,Inicio,Inicio,старт,Mulai,開始,Commencer,Starten
+12,로딩 중,Loading,正在加載中,正在加载中,Caricamento in corso,Cargando,Carregando,загрузка,Sedang memuat,ローディング中,En cours de chargerment…,beim Laden
+13,프롤로그,Prologue,序幕,序幕,Prologo,Prólogo,Prólogo,пролог,Prolog,プロローグ,Prologue,Prolog
+14,게임방법,How to play,遊戲方法,游戏方法,Modo di giocare,Modo de jugar,Como Jogar,методика игры,Cara bermain,ゲーム方法,Régles du jeu,Spielanleitung
+15,상점,ShoP,ShoP,ShoP,ShoP,ShoP,ShoP,ShoP,ShoP,ShoP,ShoP,ShoP
+16,출발,Go,出發,出发,Partenza,Salida,Partida,старт,Berangkat,出発,Départ,Start
+17,Clear,Clear,clear,clear,Cancellare,Completada,Completado,пройдено,Selesai,clear,Succès,abgeschlossen
+18,Fail,Fail,fail,fail,Fallire,Fallada,Falhado,провал,Gagal,fail,Échec,gescheitert
+19,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+20,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+21,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+22,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+23,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+24,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+25,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+26,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+27,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+28,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+29,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+30,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+31,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+32,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+33,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+34,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+35,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+36,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+37,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+38,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+39,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+40,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+41,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+42,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+43,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+44,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+45,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+46,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+47,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+48,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+49,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+50,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+51,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+52,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+53,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+54,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+55,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+56,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+57,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+58,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+59,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+60,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+61,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+62,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+63,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+64,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+65,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+66,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+67,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+68,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+69,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+70,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+71,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+72,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+73,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+74,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+75,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+76,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+77,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+78,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+79,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+80,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+81,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+82,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+83,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+84,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+85,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+86,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+87,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+88,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+89,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+90,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+91,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+92,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+93,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+94,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+95,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+96,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+97,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+98,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+99,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+100,부스터,Booster,助推器,助推器,Booster,Impulsor,Impulsionador,бустер,Booster,ブースター,Booster,Verstärker
+101,무적모드가 되어 주변 차량들을 모두 폭파시키고 스피드도 높여 준답니다.,Become invincible@ blow up other cars and raise your speed,變爲無敵模式@ 炸毀周圍的所有車輛@ 並提高速度。,变为无敌模式@ 炸毁周围的所有车辆@ 并提高速度。,Diventerà la modalità imbattibile e esploderà tutti i veicoli vicini@ E aiuterà a anche ad accelerare,Es un modo invulnerable@ acelera su coche y explota todos los vehículos de alrededor.,É um modo invulnerável@ acelera o seu carro e explode todos os veículos do redor.,непобедимая мода! взрываете посторонние машины@ также ваша скорость будет подниматься,Mode tak terkalahkan telah diaktifkan@ hancurkan semua kendaraan di sekitar dan kecepatan ditingkatkan.,無敵モードになり周辺の車を全て爆破させ、スピードも高めてくれる。,On bénéficie du mode invulnérable. On obtient alors un bonus de vitesse et toutes les voitures autour explosent.,Unschlagbar-Modus zerstört alle nahelegene Autos und erhöht Fahrgeschwindigkeit.
+102,지속시간,Duration,持續時間,持续时间,Durata,Duración,Durante,продолж. времени,Durasi,持続時間,Durée,Dauer
+103,[343434FF]{0}초 [009CFFFF]+ {1}초,[343434FF]{0}sec [009CFFFF]+ {1}sec,[343434FF]{0}秒 [009CFFFF]+ {1}秒,[343434FF]{0}秒 [009CFFFF]+ {1}秒,[343434FF]{0}sec [009CFFFF]+ {1}sec,[343434FF]{0}s [009CFFFF]+ {1}s,[343434FF]{0}seg [009CFFFF]+ {1}seg,[343434FF]{0}с. [009CFFFF]+ {1}с.,[343434FF]{0}dtk [009CFFFF]+ {1}dtk,[343434FF]{0}秒 [009CFFFF]+ {1}秒,[343434FF]{0}s [009CFFFF]+ {1}s,[343434FF]{0}s [009CFFFF]+ {1}s
+104,[343434FF]{0}초,[343434FF]{0}sec,[343434FF]{0}秒,[343434FF]{0}秒,[343434FF]{0}sec,[343434FF]{0}s,[343434FF]{0}seg,[343434FF]{0}с.,[343434FF]{0}dtk,[343434FF]{0}秒,[343434FF]{0}s,[343434FF]{0}s
+105,휠,Wheel,車輪,车轮,Ruota,Ruedas,Pneus,диск,Wheel,ホイール,Roue,Rad
+106,내 차의 스피드를 잠시동안 낮춰줘요.,Lowers the car's speed for a moment,暫時降低我的車速。 ,暂时降低我的车速。 ,Per favore rallentare la mia macchina per un po '.,Desacelera su coche por un tiempo.,Desacelera o seu carro por um tempo.,временно снижает скорость моей машины,Perlambat sebentar kecepatan kendaraanmu.,自分の車のスピードをしばらく下げる。,Diminue la vitesse de la voiture durant un court instant.,verlangsamt mein Auto kurzzeitig.
+107,회복시간,Recovery Time,恢複時間,恢复时间,Tempo di recupero,Por,Durante,время восст.,Waktu,回復時間,Temps,Heilzeit
+108,[343434FF]{0}초 [009CFFFF]- {1}초,[343434FF]{0}sec [009CFFFF]- {1}sec,[343434FF]{0}秒 [009CFFFF]- {1}秒,[343434FF]{0}秒 [009CFFFF]- {1}秒,[343434FF]{0}sec [009CFFFF]- {1}sec,[343434FF]{0}s [009CFFFF]- {1}s,[343434FF]{0}seg [009CFFFF]- {1}seg,[343434FF]{0}с. [009CFFFF]- {1}с.,[343434FF]{0}dtk [009CFFFF]- {1}dtk,[343434FF]{0}秒 [009CFFFF]- {1}秒,[343434FF]{0}s [009CFFFF]- {1}s,[343434FF]{0}s [009CFFFF]- {1}s
+109,[343434FF]{0}초,[343434FF]{0}sec,[343434FF]{0}秒,[343434FF]{0}秒,[343434FF]{0}sec,[343434FF]{0}s,[343434FF]{0}seg,[343434FF]{0}с.,[343434FF]{0}dtk,[343434FF]{0}秒,[343434FF]{0}s,[343434FF]{0}s
+110,안테나,Antenna,天線,天线,Antenna,Antena,Antena,антенна,Antena,アンテナ,Antenne,Antenne
+111,아이템 획득 시 30퍼센트 확률로 추가점수를 얻을 수 있어요.,30% chance of receiving additional points when obtaining items,獲得道具時@ 可以30%的幾率獲得追加分數。,获得道具时@ 可以30%的几率获得追加分数。,Quando acquisti l'articolo@ puoi ottenere punti aggiuntivi con la probabilità del 30%.,Puede obtener puntos adicionales con una probabilidad de 30%@ al adquirir los elementos.,Pode obter pontos adicionais com uma chance de 30%@ ao adquirir os itens.,когда вы подбираете айтем@ вы получаете дополнительно баллы с вероятностью 30% ,Poin tambahan dapat diperoleh dengan kemungkinan 30% jika mendapatkan item.,アイテムを獲得すると30%確率で追加得点をもらえる。,En obtenant cet item@ on gagne des points supplémentaires,Mit Hilfe des Items werden mit 30 Prozent Wahrscheinlichkeit mehr Punkte erzielt.
+112,추가점수,Additional points,追加分數,追加分数,Punti addizionali,Adiciona,Adiciona,допол. баллы,Poin,追加得点,pts,Punkte
+113,[343434FF]{0}점 [009CFFFF]+ {1}점,[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1}
+114,[343434FF]{0}점,[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0}
+115,범퍼,Bumper,保險杠,保险杠,Paraurti ,Parachoques,Pára-choques,бампер,Bumper,バンパー,Pare-chocs,Stoßfänger
+116,도로위의 장애물들로부터 내 차를 보호해 준답니다.,Protects the car from obstacles,道路上有障礙物時@ 保護我的車輛免受傷害。,道路上有障碍物时@ 保护我的车辆免受伤害。,Proteggerà la mia macchina dagli ostacoli sulla strada.,Protege tu coche contra los obstáculos en la carretera.,Protege o seu carro contra os obastáculos na estrada.,защищает от препятствий мою машину,Melindungi mobilmu dari berbagai rintangan di atas jalan.,道路の上の障害物から自分の車を守ってくれる。,Protège ma voiture contre les obstacles sur la route.,schützt mein Auto vor Straßenhindernissen.
+117,회피 확률,Evasion rate,迴避幾率,回避几率,Probabilità,Probabilidad de,Probabilidade de,процентность,Probabilitas,回避確率,Chance d'éviter,Wahrscheinlichkeit
+118,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%,[343434FF]{0}% [009CFFFF]+ {1}%
+119,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%,[343434FF]{0}%
+120,스포일러,Spoiler,擾流器,扰流器,Spoiler,Spoiler,Spoiler,спойлер,Spoiler,スポイラー,Spoiler,Verderber
+121,충돌 시 줄어드는 시간을 일부 보호할 수 있어요.,time reduction from crashing can be saved,碰撞時可以保護部分減少的時間。,碰撞时可以保护部分减少的时间。,È possibile proteggere un po 'di tempo in diminuzione da una collisione.,Protege un poco del tiempo de contracción en una colisión.,Protege um pouco do tempo de encolhimento em uma colisão.,при ударе можно сохранить какое-то время,Dapat melindungi sebagian waktu yang terbuang saat tabrakan,衝突した時に減る時間を節約できる。,Permet de perdre moins de temps lors d'une collision.,Zeitreduktion beim Zusammenstoß wird erspart.
+122,줄어드는 시간,Reduced time,減少的時間,减少的时间,Tempo ridotto,Por,Durante,время,Waktu,減少時間,Temps,Zeit
+123,[343434FF]{0}초 [009CFFFF]- {1}초,[343434FF]{0}sec [009CFFFF]- {1}sec,[343434FF]{0}秒 [009CFFFF]- {1}秒,[343434FF]{0}秒 [009CFFFF]- {1}秒,[343434FF]{0}sec [009CFFFF]- {1}sec,[343434FF]{0}s [009CFFFF]- {1}s,[343434FF]{0}seg [009CFFFF]- {1}seg,[343434FF]{0}с. [009CFFFF]- {1}с.,[343434FF]{0}dtk [009CFFFF]- {1}dtk,[343434FF]{0}秒 [009CFFFF]- {1}秒,[343434FF]{0}s [009CFFFF]- {1}s,[343434FF]{0}s [009CFFFF]- {1}s
+124,[343434FF]{0}초,[343434FF]{0}sec,[343434FF]{0}秒,[343434FF]{0}秒,[343434FF]{0}sec,[343434FF]{0}s,[343434FF]{0}seg,[343434FF]{0}с.,[343434FF]{0}dtk,[343434FF]{0}秒,[343434FF]{0}s,[343434FF]{0}s
+125,자석,Magnet,道具磁鐵,道具磁铁,Magnete,Imán,Ímã,магнит,Magnet,マグネット,Aimant,Magnet
+126,일정범위 안에 있는 아이템들을 끌어 당겨줘요.,Pulls the item to you within range,可吸附一定範圍內的道具。,可吸附一定范围内的道具。,Aiutarà a tirare articoli all'interno di un certo livello,Tira los elementos dentro de un intervalo determinado,Puxa os itens dentro de um determinado intervalo,притягивает близлежащие айтемы,Menarik berbagai item yang berada di jarak tertentu.,一定範囲にあるアイテムを吸い取ってくれる。,Attire tous les items présents dans un champ déterminé.,zieht nahegelegene Items im bestimmten Bereich an.
+127,효과범위,Range,效果範圍,效果范围,Livello,Rango,Faixa,предел,Jangkauan,効果範囲,Champs,Bereich
+128,[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1},[343434FF]{0} [009CFFFF]+ {1}
+129,[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0},[343434FF]{0}
+130,업그레이드,Upgrade,升級,升级,Aggiornamento,Actualizar,Atualizar,апгрейд,Upgrade,アップグレード,Améliorer,Upgrade
+131,잠김,Lock,鎖定,锁定,Blocco,Bloqueada,Bloqueada,закрыть,Terkunci,ロック,Verrouillé,Gesperrt
+132,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+133,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+134,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+135,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+136,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+137,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+138,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+139,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+140,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+141,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+142,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+143,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+144,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+145,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+146,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+147,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+148,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+149,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+150,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+151,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+152,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+153,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+154,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+155,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+156,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+157,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+158,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+159,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+160,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+161,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+162,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+163,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+164,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+165,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+166,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+167,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+168,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+169,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+170,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+171,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+172,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+173,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+174,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+175,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+176,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+177,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+178,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+179,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+180,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+181,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+182,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+183,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+184,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+185,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+186,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+187,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+188,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+189,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+190,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+191,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+192,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+193,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+194,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+195,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+196,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+197,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+198,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+199,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+200,좌우로 터치하여 장애물을 피하세요.,Touch left and right to avoid obstacles,請通過左右觸摸迴避障礙物。,请通过左右触摸回避障碍物。,Tocca a sinistra ea destra per evitare gli ostacoli.,Evite los obstáculos tocando el lado izquierdo o derecho.,Evite obstáculos tocando o lado esquerdo ou direito.,передвигаясь налево и направо избегайте препятствие,Geser ke kanan & kiri untuk menghindari rintangan.,左右にタッチして障害物から避けてください。,Touchez à gauche et à droite pour éviter les obstacles.,Links und rechts bewegen@ um Hindernisse auszuweichen.
+201,아이템을 획득하여 목표 점수를 채우면 클리어!!,Get the items to reach the target score and clear the stage,獲得道具並達到目標分數後Clear!!,获得道具并达到目标分数后Clear!!,Se acquisti articoli e riempite il punteggio di destinazione@ clear!!,¡Al alcanzar la meta de la puntuación obteniendo los items@ será completada!!,Ao bater a meta da pontuação obtendo os itens@ estará completado!!,приобретая айтемы@ набирайте баллы - пройдено!,Selesai jika mencapai poin target dengan cara memperoleh item!!,アイテムを獲得し、目標点数を満たせばクリア!!,La mission est réussie lorsque vous atteignez le score voulu avec les items.,Erhalte Items@ um erforderliche Punktzahl zu erzielen und Modus abzuschließen.
+202,터치시에 오일이 감소돼요. 오일 아이템으로 부족한 오일을 충전할 수 있어요.,Oil decreases when touched You can recharge your oil using oil items,觸摸時油會減少。 可用加油道具補充不足的油。,触摸时油会减少。 可用加油道具补充不足的油。,La benzina verrà ridotto quando si tocca. La mancanza di benzina può essere caricata con un articolo della benzina. ,Al tocar reduce el aceite. Si pierde el aceite@ puede cargar con el elemento de aceite.,Ao tocar reduce o óleo. Se ficar com falta de óleo@ poderá carregar com o item de óleo.,при нажатии отнимается масло. Айтем ойл - поможет вам заправить масло,Oil berkurang saat di-tap. Oil yang kurang dapat diisi dengan item oil.,タッチするとオイルが減少されます。オイルアイテムで足りないオイルを充電できます。,Quand vous touchez l'écran@ l'essence diminue. Vous pouvez remplir l'essence avec l'Oil item.,Öl vermindert sich bei Berührung. Mit Hilfe von Öl-Items wird Öl erfüllt
+203,자동차가 균형을 못 잡을 땐 좌우로 빠르게 4번 터치하세요.,If the car loses balance@ tap left and right quickly four times,汽車失去平衡時@ 請左右快速地觸摸4次。,汽车失去平衡时@ 请左右快速地触摸4次。,Se la macchina non è equilibrata@ toccala 4 volte rapidamente verso sinistra e destra.,Si el coche no está equilibrado@ toque 4 veces rápidamente la izquierda y la derecha,Se o carro não está equilibrado@ toque 4 vezes rapidamente a esquerda e à direita,Если машина теряет равновесие то резко нажмите в обе стороны по 4 раза,Tap 4 kali ke kanan & kiri dengan cepat saat mobil kehilangan keseimbangan.,車がバランスを取れない場合は左右に素早く4回タッチしてください。,Touchez 4 fois rapidement droite et gauche@ quand vous perdez le contrôle de la voiture.,Beim Ungleichgewicht schnell vier Mal die Taste drücken.
+204,[6A541EFF]위쪽으로 드래그하면 [ea272e]부스터[-] 스킬이 발동돼요.,[6A541EFF]Slide up to use [ea272e]Booster[-],[6A541EFF]向上拖動時@ 將發動[ea272e]助推器[-]技能。,[6A541EFF]向上拖动时@ 将发动[ea272e]助推器[-]技能。,[6A541EFF]Se ti trascini verso l'alto@ verrà attivata l'abilità di [ea272e]Booster[-].,[6A541EFF]Arrastrando hacia arriba@ se activará la habilidad [ea272e]Impulsor[-],[6A541EFF]Arrastando para cima@ será ativada a habilidade [ea272e]Impulsionador[-],[6A541EFF]если проведете вверх@ то будет включен режим [ea272e]бустер[-],[6A541EFF]Skill [ea272e]Booster[-] akan aktif jika ditarik ke atas.,[6A541EFF]上にドラッグすると [ea272e]ブースター[-] スキルが発動します。,[6A541EFF]Quand vous faites glissez votre doigt vers le haut@ la compétence [ea272e]Booster[-] est activée.,[6A541EFF]Durch Hochziehen wird [ea272e]Verstärker[-] angewendet.
+205,[6A541EFF]아래쪽으로 드래그하면 [ea272e]휠[-] 스킬이 발동돼요.,[6A541EFF]Slide down to use [ea272e]Wheel[-],[6A541EFF]向下拖動時@ 將發動[ea272e]車輪[-]技能。,[6A541EFF]向下拖动时@ 将发动[ea272e]车轮[-]技能。,[6A541EFF]Se ti trascini verso il basso@ verrà attivata l'abilità di [ea272e]Ruota[-].,[6A541EFF]Al arrastrar hacia abajo@ se activará la habilidad [ea272e]Ruedas[-],[6A541EFF]Arrastando para baixo@ será ativada a habilidade [ea272e]Pneus[-],[6A541EFF]если проведете вниз@ то будет включен режим [ea272e]диск[-],[6A541EFF]Skill [ea272e]Wheel[-] akan aktif jika ditarik ke bawah.,[6A541EFF]下にドラッグすると [ea272e]ホイール[-] スキルが発動します。,[6A541EFF]Quand vous glissez votre doigt vers le bas@ la compétence [ea272e]Roue[-] est activée.,[6A541EFF]Durch Runterziehen wird [ea272e]Rad[-] angewendet.
+206,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+207,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+208,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+209,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+210,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+211,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+212,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+213,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+214,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+215,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+216,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+217,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+218,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+219,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+220,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+221,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+222,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+223,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+224,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+225,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+226,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+227,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+228,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+229,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+230,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+231,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+232,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+233,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+234,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+235,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+236,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+237,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+238,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+239,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+240,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+241,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+242,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+243,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+244,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+245,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+246,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+247,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+248,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+249,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+250,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+251,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+252,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+253,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+254,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+255,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+256,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+257,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+258,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+259,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+260,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+261,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+262,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+263,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+264,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+265,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+266,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+267,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+268,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+269,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+270,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+271,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+272,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+273,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+274,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+275,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+276,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+277,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+278,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+279,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+280,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+281,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+282,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+283,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+284,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+285,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+286,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+287,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+288,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+289,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+290,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+291,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+292,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+293,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+294,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+295,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+296,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+297,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+298,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+299,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+300,어는 화창한 날 운전을 하고 있었는데\n갑자기 낯선 차가 내 앞에 끼어들었어.,I was driving on a sunny day \nwhen a strange car came along and cut in front of me ,在某個晴朗的日子正在駕駛@\n突然一輛陌生的車輛插入我的前方。,在某个晴朗的日子正在驾驶@\n突然一辆陌生的车辆插入我的前方。,Stavo guidando in una giornata di sole.\nAll'improvviso una strana macchina mi fece davanti a me.,¡En un día de sol@ conduciendo en la buena!\nDe repente un coche extraño se quedó frente a mí.,Em um dia de sol@ eu dirigindo na boa! \nDe repente um carro estranho ficou na minha frente!,Однажды я ехал за рулем\nи вдруг незнакомая машина подрезала меня,Di suatu hari yang cerah saat aku mengemudi@\ntiba-tiba ada mobil tak dikenal menyalip didepanku.,ある晴れた日、運転をしていたところ、\nいきなり車が私の前に割り込んで来た。 ,Un beau jour@ alors que je conduisais@ \nune étrange voiture m'a soudainement doublé.,An einem schönen Tag fuhr ich mein Auto@ als plötzlich ein fremdes Auto vor mir hielt.
+301,내 차는 산산조각이 났고 그 차는 사라져버렸지.\n잠깐! 그가 단서를 남기고 갔어.,My car crashed into pieces and the car in front disappeared.\nWait! He left a clue.,我的車變得支離破碎@ 而那輛車卻消失得無影無蹤。\n稍等! 他留下了線索。,我的车变得支离破碎@ 而那辆车却消失得无影无踪。\n稍等! 他留下了线索。,La mia macchina era spezzata e  la macchina scomparve. \nAspetta! Lui mi ha lasciato un indizio.,Mi coche fue totalmente roto y ese coche desapareció\n¡Peraí! ¡Él dejó una pista!,Meu carro foi totalmente quebrado e aquele carro desapareceu\nPeraí! Ele deixou uma pista!,Моя машина в дребезге@ а преступник исчез.\nПостой! Он оставил улики.,Mobilku hancur berkeping-keping dan mobil itu hilang entah kemana.\nTunggu! Dia meninggalkan sebuah bukti.,私の車は粉々になり、その車は消えてしまった。 \nちょっと！彼が手がかりを残した。 ,Ma voiture a été gravement endommagée mais cette étrange voiture s'est enfuie.\nUn instant! Il a laissé des indices.,Es zersprang mein Auto in tausend Stücke und verschwand. Warte mal! Es hinterließ einen Hinweis.
+302,네가 누군지 모르지만 너를 찾아낼 거야.\n그리고..,I don't know who you are@ but I will find you…\nand I will…,雖然不知道你是誰@ 但我一定會找到你。\n並且..,虽然不知道你是谁@ 但我一定会找到你。 \n并且..,Non so chi sei ma ti troverò. \nE..,No sé quién eres@ pero lo encontraré.\nY ....,Eu não sei quem você é@ mas vou encontrá-lo.\nE....,не знаю кто ты@ но найду тебя.\nИ...,Aku tidak tahu siapa kamu tapi aku pasti akan menemukanmu.\nLalu..,君が誰なのか分からないが、君を探し出すよ。 \nそして…',Je ne sais pas qui tu es@ mais je te retrouverai bientôt.\nEt…..,Ich weiss zwar nicht wer du bist@ aber ich werde dich finden… Und ich werde…
+303,20XX XX XX 일요일,Sunday@ XXX XX@ 20XX,20XX XX XX 周日,20XX XX XX 周日,Domenica@ XX XXX@ 20XX,Domingo@ XX XXX@ 20XX,Domingo@ XX XXX@ 20XX,воскресенье@  XX XXX@ 20XX,Hari Minggu@  XX XXX@ 20XX,20XX XX XX 日曜日,Dimanche@  XX XXX@ 20XX,Sonntag@  XX XXX@ 20XX 
+304,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+305,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+306,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+307,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+308,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+309,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+310,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+311,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+312,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+313,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+314,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+315,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+316,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+317,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+318,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+319,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+320,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+321,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+322,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+323,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+324,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+325,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+326,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+327,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+328,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+329,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+330,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+331,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+332,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+333,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+334,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+335,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+336,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+337,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+338,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+339,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+340,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+341,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+342,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+343,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+344,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+345,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+346,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+347,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+348,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+349,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+350,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+351,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+352,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+353,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+354,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+355,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+356,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+357,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+358,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+359,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+360,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+361,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+362,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+363,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+364,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+365,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+366,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+367,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+368,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+369,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+370,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+371,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+372,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+373,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+374,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+375,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+376,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+377,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+378,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+379,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+380,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+381,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+382,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+383,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+384,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+385,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+386,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+387,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+388,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+389,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+390,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+391,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+392,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+393,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+394,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+395,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+396,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+397,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+398,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+399,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+400,언어,Language,語言,语言,Lingua,Idioma,Linguagem,Языки,Bahasa,言語,Langues,Sprache
+401,한국어,Korean,韓國語,韩国语,Coreano,Coreano,Coreano,Корейский,Korea,韓国語,Coréen,Koreanisch
+402,영어,English,英語,英语,Inglese,Español,Inglês,Английский,Inggris,英語,Anglais,Englisch
+403,중국어(번체),Chinese (Traditional),中國語(繁體),中国语(繁体),Cinese (tradizionale),Chino (tradicional),Chinês (tradicional),Китайский (оригинальный),Cina (Tradisional),中国語(繁体),Chinois (traditionnel),Chinesisch (traditionell)
+404,중국어(간체),Chinese (Simplified),中國語(簡體),中国语(简体),Cinese (semplificato),Chino (simplificado),Chinês (Simplificado),Китайский (упрощенный),Cina (Sederhana),中国語(簡体),Chinois (simplifié),Chinesisch (vereinfacht)
+405,이탈리아어,Italian,意大利語,意大利语,Italiano,Español,Italiano,Итальянский,Itali,イタリア語,Italien,Italienisch
+406,스페인어,Spanish,西班牙語,西班牙语,Spagnolo,Español,Espanhol,Испанский,Spanyol,スペイン語,Espagnol,Spanisch
+407,포루투갈어,Portuguese ,葡萄牙語,葡萄牙语,Portoghese,Portugues,Portugues,Португальский,Portugal,ポルトガル語,Portugais,Portuguesisch
+408,러시아어,Russian,俄羅斯語,俄罗斯语,Russo,Ruso,Russo,Русский,Rusia,ロシア語,Russe,Russisch
+409,인도네시아어,Indonesian,印度尼西亞語,印度尼西亚语,Indonesiano,Indonesia,Indonésio,Индонезийский,Indonesia,インドネシア語,Indonésien,Indonesisch
+410,일본어,Japanese,日語,日语,Giapponese,Japonés,Japonês,Японский,Jepang,日本語,Japonais,Japanisch
+411,프랑스어,French,法語,法语,Francese,Español,Francês,Французский,Perancis,フランス語,Français,Französisch
+412,독일어,German,德語,德语,Tedesco,Español,Alemão,Германский,Jerman,ドイツ語,Allemand,Deutsch
+413,about beeside,About Beeside…,About Beeside…,About Beeside…,su beside (beside è il nome della società),Sobre el Beeside,Sobre o Beeside,о Beeside,Tentang Beeside,about beeside,A propos de Beeside,über Beeside
+414,designer,Designer,Designer,Designer,designer,Diseñador,Designer,дизайнер,Designer,デザイナー,Designer,Designer
+415,programmer,Programmer,Programmer,Programmer,programmatore,Programador,Programador,программист,Programmer,プログラマー,Programmeur,Programmierer
+416,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+417,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+418,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+419,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+420,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+421,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+422,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+423,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+424,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+425,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+426,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+427,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+428,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+429,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+430,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+431,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+432,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+433,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+434,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+435,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+436,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+437,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+438,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+439,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+440,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+441,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+442,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+443,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+444,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+445,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+446,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+447,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+448,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+449,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+450,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+451,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+452,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+453,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+454,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+455,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+456,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+457,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+458,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+459,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+460,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+461,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+462,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+463,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+464,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+465,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+466,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+467,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+468,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+469,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+470,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+471,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+472,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+473,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+474,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+475,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+476,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+477,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+478,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+479,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+480,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+481,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+482,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+483,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+484,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+485,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+486,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+487,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+488,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+489,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+490,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+491,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+492,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+493,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+494,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+495,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+496,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+497,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+498,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+499,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+500,상점에 오신 것을 환영합니다.,Welcome to the shop,歡迎光臨商店。,欢迎光临商店。,Benvenuti nel negozio,Bienvenido a la tienda.,Bem-vindo à loja.,Приветствуем вас в маркет.,Selamat datang di toko kami.,いらっしゃいませ！,Bienvenue au magasin. ,Willkommen im Geschäft
+501,광고 제거 상품을 구입하시면 키 추가 보상을 위한 광고를 제외한 게임 내 모든 광고가 제거됩니다. ,Purchase ad-free product to remove all ads in the game except for additional key bonus ads. ,如果購買廣告清除商品@以清除遊戲內所有廣告。可獲得KEY追加獎勵的廣告除外）,如果购买广告清除商品@ 可以清除游戏内所有广告。可获得KEY追加奖励的广告除外）,Quando acquisti un prodotto di rimozione della pubblicità per la compensazione aggiuntiva della chiave tranne la pubblicità@ tutte le pubblicità del gioco verranno rimosse.,Cuando se compra un producto de versión de anuncios eliminados@ todos los anuncios en el juego se eliminan@ excepto los anuncios para recompensas de clave adicionales.,Quando você compra um produto de versão de anúncios removidos@ todos os anúncios no jogo serão removidos@ exceto os anúncios para recompensas de chave adicionais.,Если вы приобретете пакет для удаления реклам@ все рекламы в игре исчезнут кроме рекламы для предоставления дополнительных ключей .,Seluruh iklan di dalam game akan terhapus  jika membeli produk penghilang iklan kecuali untuk iklan yang memberikan bonus tambahan key.,広告削除商品を購入すると、鍵の追加補償のためな広告を除き、ゲーム内すべての広告が削除されます。 ,Si vous achetez l'item qui désactive les publicités@ toutes les publicités seront désactivées sauf celles permettent d'obtenir des clés à titre de récompense.,Erwerbe werbefreie Produkte@ um alle Werbungen im Spiel außer bei Schlüsselbonus zu entfernen
+502,구입,Purchase,購買,购买,Acquisto,Comprar,Comprar,Купить,Beli,購入,Achat,Kaufen
+503,취소,Cancel,取消,取消,Cancellazione ,Cancelar,Cancelar,Отменить,Batal,キャンセル,Annuler,Widerrufen
+504,키,Key,Key,Key,Key,Key,Key,Key,Key,Key,Key,Key
+505,광고 제거,Remove ads.,清除廣告,清除广告,Rimuovere annunci,Eliminar Public.,Remover Public.,Убрать рекл.,Hilangkan iklan,広告削除,Supprimer les pubs,Werbung entfernen
+506,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+507,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+508,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+509,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+510,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+511,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+512,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+513,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+514,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+515,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+516,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+517,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+518,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+519,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+520,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+521,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+522,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+523,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+524,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+525,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+526,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+527,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+528,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+529,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+530,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+531,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+532,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+533,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+534,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+535,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+536,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+537,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+538,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+539,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+540,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+541,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+542,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+543,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+544,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+545,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+546,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+547,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+548,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+549,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+550,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+551,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+552,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+553,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+554,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+555,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+556,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+557,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+558,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+559,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+560,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+561,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+562,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+563,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+564,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+565,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+566,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+567,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+568,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+569,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+570,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+571,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+572,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+573,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+574,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+575,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+576,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+577,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+578,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+579,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+580,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+581,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+582,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+583,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+584,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+585,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+586,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+587,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+588,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+589,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+590,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+591,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+592,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+593,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+594,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+595,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+596,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+597,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+598,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+599,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+600,터치할 때마다 오일이 줄어들어요.,Oil level decreased when touched,每當觸摸時油就會減少。,每当触摸时油就会减少。,Ogni volta che si tocca@ la benzina viene ridotto.,Cada vez que toca el aceite se reduce.,Cada vez que tocar o óleo é reduzido.,при нажатии снижается уровень масла,Oil akan berkurang setiap di-tap.,タッチする度にオイルが減ります。,Chaque fois que vous touchez l'écran@ l'essence diminue.,durch Berührung erniedrigt sich das Öl-Level.
+601,장애물이나 다른 차에 충돌할 때마다 제한 시간이 조금씩 줄어들어요.,The time limit slowly reduces when crashing into cars and obstacles,每當與障礙物或其他車輛碰撞時@ 限制時間就會逐漸減少。,每当与障碍物或其他车辆碰撞时@ 限制时间就会逐渐减少。,Ogni volta che se colpisce un ostacolo o un'altra macchina@ il limite di tempo sarà diminuito gradualmente.,Cada vez que golpee un obstáculo u otro coche@ el tiempo de limitación se reducirá ligeramente.,Cada vez que for bater um obstáculo ou outro carro@ o tempo de limite será diminuida ligeiramente.,при столкновении с препятствиями или машиной время уменьшается,Batas waktu berkurang sedikit demi sedikit setiap bertabrakan dengan rintangan atau mobil lain.,障害物や他の車に衝突する度に制限時間が少しずつ減ります。,Chaque fois que vous entrez en collision avec des voitures ou des obstacles@ votre temps diminue.,Zeitlimit verkürzt sich langsam bei der Abprallung mit Autos und Hindernissen.
+602,새로운 스테이지를 클리어하면 더 많은 보상을 얻을 수 있어요.,When new stage is cleared@ more rewards can be earned,通過新關卡後可獲得更多的獎勵。,通过新关卡后可获得更多的奖励。,Puoi ottenere più premio cancellando il nuovo livello. ,Puede obtener más recompensas completando la nueva etapa.,Poderá obter mais recompensas completando o novo estágio.,если вы пройдете новую стадию вы получите дополнительное награждение,Kamu bisa memperoleh bonus lebih banyak lagi jika menyelesaikan stage baru. ,新しいステージをクリアすると、より多い補償をもらえます。,Vous pouvez obtenir plus de récompenses lorsque vous accédez à un nouveau stage.,Neue Stage abgeschlossen@ nun gibt es mehr Bonusse.
+603,경찰차에 충돌해서 비틀비틀거릴 때 벽에 부딪히면 폭발한답니다.,Your car will explode when hitting the wall while losing balance from crashing into police cars,與警車碰撞後變得搖搖晃晃時@ 如果撞在牆上就會爆炸。,与警车碰撞后变得摇摇晃晃时@ 如果撞在墙上就会爆炸。,Quando hai barcollato dopo la collisione da un'auto di pattuglia@ se colpisce contro il muro@ sarà esploso. ,Si golpea la pared en el momento en que está tambaleando después de golpear un coche policial@ estallará inmediatamente.,Se bater na parede no momento que está cambaleando após bater um carro policial@ explodirá imediatamente.,при столкновении с полицейской машиной@ машину будет вилять и если столкнетесь со стеной то произойдет взрыв,Mobil akan meledak jika oleng menabrak tembok setelah menabrak mobil polisi.,警察車に衝突してよたよたする時に壁にぶつかると爆発します。,Faites attention à ne pas rentrer en collision avec une voiture de police. Votre voiture explosera immédiatement si elle heurte un mur suite à une perte de contrôle.,Das Auto explodiert bei Fahrt gegen Wand@ verursacht durch Zusammenstoß mit Polizeiwagen.
+604,커다란 트럭에 충돌하면 바로 폭발하니까 조심하세요.,The car will explode when crashing into large trucks@ so be careful.,與巨大的卡車碰撞後會馬上爆炸@ 請小心。,与巨大的卡车碰撞后会马上爆炸@ 请小心。,Se colpisce un grande camion@ esploderà immediatamente. Attenzione.,Su coche explotará inmediatamente al golpear con un camión grande.,O seu carro explodirá imediatamente ao bater com um caminhão grande.,будьте осторожны с большим грузовиком@ потому что при столкновении машина взорвется,Berhati-hatilah karena mobil akan meledak sesaat setelah menabrak truk besar.,大きなトラックに衝突すると、すぐ爆発するので気をつけてください。,Faites attention à ne pas rentrer en collision avec un grand camion. Votre voiture explosera immédiatement.,Achte darauf@ dass du nicht gegen große LKWs fährst und dein Auto exlodieren lässt.
+605,방지턱을 지날 때 내 차의 속도가 줄어들어요.,Speed decreases over speed bumps,經過減速帶時@ 我的車速會降低。,经过减速带时@ 我的车速会降低。,Quando passi l'incidente di percorso@ la velocità della mia macchina sarà diminuita.,Al pasar en el lomo disminuye la velocidad de su coche.,Ao passar na lombada diminui a velocidade do seu carro.,когда вы переезжаете "лежачий полицейскии"@ скорость машины будет падать.,Kecepatan mobilmu akan berkurang jika melintasi polisi tidur.,段差プレートを通る時には車の速度が減ります。,Votre vitesse diminue lorsque vous passez sur un ralentisseur.,Auto verlangsamt sich auf der Fahrbahnschwelle.
+606,해골 맨홀 위를 지나면 비틀비틀거릴 거예요.,The car will lose balance over skull manholes.,如果從骷髅窨井上面經過就會變得搖搖晃晃。,如果从骷髅窨井上面经过就会变得摇摇晃晃。,Quando passi oltre il pozzetto dello scheletro@ sarà barcollato.,Al pasar por encima del pozo de visita de un esqueleto comenzará a tambalear.,Ao passar por cima do poço de visita de um esqueleto começará a cambalear.,если проедете через крышку люка (череп)@ то машина поедет ходуном,Mobil oleng jika melewati lubang tengkorak.,骸骨のマンホールの上を通ると、よたよたしてしまいます。,La voiture peut perdre le contrôle quand vous passer au-dessus d'une plaque d'égout squelette.,Bei Fahrt über Schädel-Mannloch gerät das Auto aus dem Gleichgewicht.
+607,앰뷸런스가 지나가면 다른 차들이 길을 비켜줘요.,When an ambulance passes by@ other cars will clear the way,急救車經過時其他的車會讓路。,急救车经过时其他的车会让路。,Le altre automobili si allontaneranno dalla strada quando passa l'ambulanza.,Cuando pasa una ambulancia los coches salen del camino.,Quando passa uma ambulância os carros saem do caminho.,когда проезжает скорая помощь@ машины уступят дорогу,Mobil lain akan memberi jalan jika ambulan lewat.,救急車が来ると、他の車が道をあけてくれます。,Les voitures s'écartent pour laisser passer l'ambulance.,Wenn eine Ambulanz vorbeifährt@ fahren andere Autos aus dem Weg.
+608,플레이 타임이 길어지면 뒤에서 트럭이 쫓아온답니다.,A truck will chase after with long play time,如果遊戲時間變長@ 後面會有卡車追來。,如果游戏时间变长@ 后面会有卡车追来。,Quando il tempo di gioco diventa più lungo@ un camion ti seguirà da dietro.,Cuando el tiempo del juego se demore@ el camión seguirá su coche.,Quando o tempo do jogo for demorar@ o caminhão estará seguindo o seu carro. ,если вы тянете время игры@ за вами будет преследовать грузовик,Truk akan mengejar dari belakang jika play time meningkat.,プレータイムが長くなると、後からトラックが追ってきます。,Des camions vous poursuivront lorsque le temps de jeu s'allongera trop.,Bei zu langer Spielzeit wird ein LKW hinterherfahren.
+609,광고 차량에 충돌하면 광고 시청을 하게 된답니다.,When you crash into advertisement truck@ you have to watch an ad.,如果與廣告車輛碰撞@ 將會觀看廣告。,如果与广告车辆碰撞@ 将会观看广告。,Se colpisce contro l’auto pubblicitario@ guarderai la pubblicità.,Al golpear con el coche de propagación@ comenzará a ver los anuncios.,Ao bater com o carro de propagandas@ começará a assistir os anúncios.,если вы столкнетесь с рекламной машиной@ вам придется посмотреть рекламу,Iklan akan diperlihatkan jika menabrak mobil khusus mobil iklan.,広告の車に衝突すると、広告を見る事になります。,Si vous entrez en collision avec une voiture de publicité@ vous devez regarder une publicité.,Wenn du gegen Werbe-LKW fährst@ musst du eine Werbung anschauen.
+610,게임 플레이 후 광고 시청을 하면 추가 보상을 받을 수 있어요.,Watch the ad after gameplay for additional rewards ,玩遊戲後如果觀看廣告@ 可獲得追加獎勵。,玩游戏后如果观看广告@ 可获得追加奖励。,Si puo ottenere il premio addizionale se guardi la pubblicità dopo aver fatto un gioco. ,Podrá obtener las recompensas adicionales@ viendo los anuncios después del juego@,Poderá obter as recompensas adicionais@ assistindo os anúncios após o jogo@ ,если после прохождения стадий просмотрите рекламу@ вы получите дополнительную награду.,Bonus tambahan dapat diperoleh jika menonton iklan setelah bermain game.,ゲームプレー後に広告を見ると、追加補償をもらえます。,Vous pouvez obtenir des récompenses supplémentaires si vous regardez des publicités après une partie.,Nach dem Anschuen einer Werbung erhält man zusätzliche Bonusse.
+611,키를 이용해서 자동차를 튜닝해보세요.,Use the keys to customize your car,利用KEY改裝汽車吧。,利用KEY改装汽车吧。,Metta a punto la tua macchina usando la chiave.,Ajuste su coche utilizando las llaves.,Ajuste o seu carro utilizando as chaves.,используя ключи тюнингуйте машины.,Cobalah men-tuning mobil menggunakan key.,鍵を使って自動車をチューニングしてみてください。,Essayez de personnaliser votre voiture avec des clés.,Mit Hilfe von Schlüsseln kannst du dein Auto individuell einrichten.
+612,자동차를 튜닝하면 더 쉽게 게임에서 승리할 수 있어요.,Customize your car for easier wins,如果整修汽車@ 可以更輕松地在遊戲中取勝。,如果整修汽车@ 可以更轻松地在游戏中取胜。,Se ti mette a punto la tua macchina@ puoi vincere più facilmente il gioco.,Ajustando su coche podrá ganar más fácilmente en el juego.,Ajustando o seu carro poderá ganhar mais facilmente no jogo.,если вы сделаете тюнинг@ у вас будет больше возможностей выиграть.,Kemenangan dalam game dapat diperoleh dengan mudah jika mobil di-tuning.,車をチューニングすると、もっと楽にゲームに勝利する事ができます。,En personnalisant votre voiture@ vous pouvez gagner plus facilement.,Richte dein Auto individuell ein@ um einfacher zu siegen.
+613,스테이지 모드에서 차근차근 실력을 키워 보세요.,Try Stage Mode to train yourself.,在闖關模式下穩紮穩打地增強實力吧。,在闯关模式下稳扎稳打地增强实力吧。,Cerca di migliorare le tue abilità nella modalità di livello.,Aumente sus habilidades en el modo de práctica.,Aumente suas habilidades no modo estágio.,повышайте свой уровень проходя стадийную моду,Kembangkan kemampuan secara perlahan di mode stage.,ステージモードで着実に実力をつけてみてください。,Vous pouvez améliorer vos compétences en vous entraînant dans le mode Stage.,Versuche Stage-Modus@ um das Spiel zu üben.
+614,대전 모드에서 다른 유저와 대결을 펼쳐 보세요.,Compete with other users in VS Mode,在交戰模式下與其他用戶決鬥吧。,在交战模式下与其他用户决斗吧。,Prova a combattere con un altro utente nella modalità di combattimento.,Encuentra a otros usuarios en el modo de combate.,Encontre com os outros usuários no modo combate.,попробуйте состязаться с другим партнером в моде состязаний,Cobalah bertempur dengan user lain di mode versus.,対戦モードで他のユーザーと対決してみてください。,Entrer dans le mode combat pour affronter des adversaires.,Spiele mit anderen Spielern im Kampf-Modus.
+615,무한 모드에서 최고의 기록을 달성해 보세요.,Try infinity Mode to get the highest score,在無限模式下達成最高的記錄吧。,在无限模式下达成最高的记录吧。,Ottieni il miglior record nella modalità infinita.,Obtenga su mejor registro en el modo infinito.,Obtenha o seu melhor registro no modo infinito.,попробуйте достичь высшего уровня в бесконечной моде.,Raihlah rekor tertinggi di mode infinite. ,無限モードで最高の記録を達成してみてください。,Vous pouvez obtenir des scores encore plus élevés dans le mode infini.,Versuche Grenzenlos-Modus@ um höchste Punkte zu erzielen.
+616,상점에서 광고 제거 상품을 구입할 수 있어요.,You can buy ads-free item from the shop,在商店可以購買廣告清除商品。,在商店可以购买广告清除商品。,È possibile acquistare un prodotto di rimozione della pubblicità dal negozio.,Podrá comparar en la tienda el paquete de eliminación de anuncios.,Poderá compar na loja o pacote de remoção de anúncios.,в маркете вы можете купить пакет для удаления реклам,Produk penghilang iklan dapat dibeli di toko.,ショップで広告除去商品が購入できます。,Vous pouvez acheter au shop l'item qui désactive les publicité.,Im Shop kannst du kostenfreie Items kaufen.
+617,상점에서 광고 제거 상품을 구입할 수 있어요.,You can buy ads-free item from the shop,在商店可以購買廣告清除商品。,在商店可以购买广告清除商品。,È possibile acquistare un prodotto di rimozione della pubblicità dal negozio.,Podrá comparar en la tienda el paquete de eliminación de anuncios.,Poderá compar na loja o pacote de remoção de anúncios.,в маркете вы можете купить пакет для удаления реклам,Produk penghilang iklan dapat dibeli di toko.,ショップで広告除去商品が購入できます。,Vous pouvez acheter au shop l'item qui désactive les publicités.,Im Shop kannst du kostenfreie Items kaufen.
+618,상점에서 더 많은 키를 구입할 수 있어요.,You can buy more keys from the shop,在商店可以購買更多的KEY。,在商店可以购买更多的KEY。,È possibile acquistare più chiavi dal negozio.,En la tienda usted puede comprar más llaves.,Na loja você pode comprar mais chaves.,в маркете вы можете купить ключи,Kamu bisa beli key lebih banyak lagi di toko.,ショップでもっと多い鍵が購入できます。,Vous pouvez acheter au shop des clés supplémentaires.,Im Shop kannst du mehr Schlüsseln kaufen.
+619,10콤보를 달성하면 신나는 피버 타임 시작!!,Fever Time starts after achieving 10 combos,如果達成10combo@ 令人興奮的狂熱時間將會開始!!,如果达成10combo@ 令人兴奋的狂热时间将会开始!!,Quando ti ottieni 10 combo@ inizierà un gioco eccitante di fever!!,¡Al conseguir 10 combo@ comienza el Fiver Time !!,Ao conseguir 10 combo@ começa o Fiver Time!!,после достижения 10 комбо у вас начнется фивер тайм!,Fevertime yang mengasyikan dimulai jika mencapai 10 combo.,10コンボを達成すれば、楽しいフィーバーモードが開始!!,Si vous faites 10 combos@ le Fever time commence.,Fever Time beginnt wenn du 10 Kombos erzielst.
+620,상위 스테이지로 갈수록 자동차 속도가 빨라진답니다.,Car speed increases as you move up the stages,關卡等級越高@ 汽車的速度就會越來越快。,关卡等级越高@ 汽车的速度就会越来越快。,Quando vai al livello più alto@ la velocità dell'auto andrà più veloce.,A cada etapa superior aumenta la velocidad de su coche.,A cada estágio superior aumenta a velocidade do seu carro.,при повышений стадии скорость машины возрастает.,Kecepatan mobil semakin cepat jika terus naik ke stage lebih tinggi.,上位のステージへ行くほど車の速度は早くなります。,Plus le niveau est élevé@ plus la vitesse est rapide.,Je höher die Stage@ desto schneller fährt das Auto.
+621,오일이 부족할 때 [Low Oil]표지판이 나와요.,[Low Oil] sign turns on when oil is running low,油不足時會出現[Low Oil]標志板。,油不足时会出现[Low Oil]标志板。,Quando in mancanza della benzina@ viene visualizzato il segno di [Low Oil].,Cuando el aceite está bajo@ muestra la señal [Low Oil].,Quando o óleo está baixo@ mostra o sinal [Low Oil].,когда у вас не будет хватать масла высветится табло  [Low Oil],Plang [Low Oil] akan ditampilkan jika oil tidak cukup.,オイルが足りないと「Low Oil」標識版が出ます。,Le signal [Low Oil] s'affiche lorsque vous manquez d'essence.,[Low Oil] Signal erscheint wenn das Auto zu wenig Öl hat.
+622,시간이 부족할 때 [No Time]표지판이 나와요.,[No Time] sign turns on when time is running out,時間不足時會出現[No Time]標志板。,时间不足时会出现[No Time]标志板。,Quando in mancanza del tempo@ viene visualizzato il segno di [No Time].,Cuando no hay suficiente tiempo@ muestra la señal [No Time],Quando não há tempo suficiente@ mostra o sinal [No Time],когад у вас не будет хватать времени высветится табло [No Time],Plang [No Time] akan ditampilkan jika waktu tidak cukup.,時間が足りないと「No Time」標識版が出ます。,Le signal [No Time] s'affiche lorsque vous manquez de temps.,[No Time] Signal erscheint wenn die Zeit knapp wird.
+623,좌우로 터치하여 장애물을 피하세요.,Evade obstacles by touching left and right,請通過左右觸摸迴避障礙物。,请通过左右触摸回避障碍物。,Tocca a sinistra ea destra per evitare gli ostacoli.,Evite los obstáculos tocando el lado izquierdo o derecho.,Evite obstáculos tocando o lado esquerdo ou direito.,передвигаясь налево и направо избегайте препятствия,Geser ke kanan & kiri untuk menghindari rintangan.,左右にタッチし障害物からよけてください。,Touchez à gauche et à droite pour éviter les obstacles.,Vermeide Hindernisse durch Links- und Rechtsdrücken der Taste.
+624,아이템을 획득하여 목표 점수를 채우면 클리어!!,Get the items to reach the target score and clear the stage,獲得道具並達到目標分數後Clear!!,获得道具并达到目标分数后Clear!!,Se acquisti articoli e riempite il punteggio di destinazione@ chiaro !!,¡Al golpear la meta de la puntuación obteniendo los items@ será completado !!,Ao bater a meta da pontuação obtendo os itens@ estará completado!!,приобретая айтем и наполняя баллы - будет пройдено!,Selesai jika mencapai poin target dengan memperoleh item!,アイテムを獲得し目標点数を果たせばクリアー！,Grâce aux items vous pouvez cumuler les points@ et ainsi remplir la mission.,Erhalte Items@ um erforderliche Punktzahl zu erzielen und Modus abzuschließen.
+625,터치시에 오일이 감소돼요. 오일 아이템으로 부족한 오일을 충전할 수 있어요.,Oil decreases when touched. You can recharge your oil using oil items,觸摸時油會減少。可用加油道具補充不足的油。,触摸时油会减少。可用加油道具补充不足的油。,La benzina verrà ridotto quando si tocca. La mancanza di benzina può essere caricata con un articolo della benzina. ,Al tocar reduce el aceite. Si pierde el aceite@ puede cargar con el elemento de aceite.,Ao tocar reduce o óleo. Se ficar com falta de óleo@ poderá carregar com o item de óleo.,при нажатии отнимается масло. Айтем ойл - поможет вам заправить масло.,Oil berkurang saat di-tap. Oil yang kurang dapat diisi dengan item oil.,タッチするとオイルが減ります。 アイルアイテムで足りないオイルをチャージできます。,Si vous touchez l'écran@ vous perdrez de l'essence. Vous pouvez remplir l'essence en obtenant l'Oil item.,Öl vermindert sich bei Berührung. Mit Hilfe von Öl-Items wird Öl erfüllt
+626,자동차가 균형을 못 잡을 땐 좌우로 빠르게 4번 터치하세요.,If the car loses balance@ tap left and right quickly four times,汽車失去平衡時@ 請左右快速地觸摸4次。,汽车失去平衡时@ 请左右快速地触摸4次。,Se la macchina non è equilibrata@ toccala 4 volte rapidamente verso sinistra e destra.,Si el coche no está equilibrado@ toque 4 veces rápidamente la izquierda y la derecha,Se o carro não está equilibrado@ toque 4 vezes rapidamente a esquerda e à direita,Если машина теряет равновесие то резко нажмите в обе стороны по 4 раза,Tap 4 kali ke kanan & kiri dengan cepat saat mobil kehilangan keseimbangan.,車がバランスを取れない場合は左右に早く4回タッチしてください。,Touchez 4 fois rapidement@ pour ne pas perdre le contrôle de votre voiture.,Beim Ungleichgewicht schnell vier Mal die Taste drücken.
+627,위쪽으로 드래그하면 [부스터] 스킬이 발동돼요.,Slide up to use [Booster],向上拖動時[助推器]技能將啓動。,向上拖动时[助推器]技能将启动。,Se ti trascini verso l'alto@ verrà attivata l'abilità di [Booster].,Arrastrando hacia arriba@ se activará la habilidad [Impulsor],Arrastando para cima@ será ativada a habilidade [Impulsionador],если проведете вверх@ то будет включен режим [бустер],Skill [Booster] akan aktif jika ditarik ke atas.,上にドラッグすると「ブースター」スキルが発動します。,Si vous faites glisser votre doigt vers le haut@ la compétence [Booster] est activée.,Durch Hochziehen wird [Verstärker] angewendet
+628,아래쪽으로 드래그하면 [휠] 스킬이 발동돼요.,Slide down to use [Wheel],向下拖動時[車輪]技能將啓動。,向下拖动时[车轮]技能将启动。,Se ti trascini verso il basso@ verrà attivata l'abilità di [Ruota].,Al arrastrar hacia abajo@ se activará la habilidad [Ruedas],Arrastando para baixo@ será ativada a habilidade [Pneus],если проведете вниз@ то будет включен режим [диск],Skill [Wheel] akan aktif jika ditarik ke bawah.,下にドラッグすると「ホイール」スキルが発動します。,Si vous faites glisser votre doigt vers le bas@ la compétence [Roue] est activée.,Durch Runterziehen wird [Rad] angewendet
+629,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+630,경찰차에 충돌해서 비틀비틀거릴 때 벽에 부딪히면 폭발한답니다.,Your car will explode when hitting the wall while losing balance from crashing into police cars,與警車碰撞後變得搖搖晃晃時@ 如果撞在牆上就會爆炸。,与警车碰撞后变得摇摇晃晃时@ 如果撞在墙上就会爆炸。,Quando hai barcollato dopo la collisione da un'auto di pattuglia@ se colpisce contro il muro@ sarà esploso. ,Si golpea la pared en el momento en que está tambaleando después de golpear un coche policial@ estallará inmediatamente.,Se bater na parede no momento que está cambaleando após bater um carro policial@ explodirá imediatamente.,при столкновении с полицейской машиной@ машину будет вилять и если столкнетесь со стеной то произойдет взрыв,Mobil akan meledak jika oleng menabrak tembok setelah menabrak mobil polisi.,警察車に衝突してよたよたする時に壁にぶつかると爆発します。,Faites attention à ne pas rentrer en collision avec une voiture de police. Votre voiture explosera immédiatement si elle heurte un mur suite à une perte de contrôle.,Das Auto explodiert bei Fahrt gegen Wand@ verursacht durch Zusammenstoß mit Polizeiwagen.
+631,커다란 트럭에 충돌하면 바로 폭발하니까 조심하세요.,The car will explode when crashing into large trucks@ so be careful.,與巨大的卡車碰撞後會馬上爆炸@ 請小心。,与巨大的卡车碰撞后会马上爆炸@ 请小心。,Se colpisce un grande camion@ esploderà immediatamente. Attenzione.,Su coche explotará inmediatamente al golpear con un camión grande,O seu carro explodirá imediatamente ao bater com um caminhão grande,будьте осторожны с большим грузовиком@ потому что при столкновении машина взорвется,Berhati-hatilah karena mobil akan meledak sesaat setelah menabrak truk besar.,大きなトラックに衝突すると、すぐ爆発するので気をつけてください。,Faites attention à ne pas rentrer en collision avec un grand camion. Votre voiture explosera immédiatement.,Achte darauf@ dass du nicht gegen große LKWs fährst und dein Auto exlodieren lässt.
+632,방지턱을 지날 때 내 차의 속도가 줄어들어요.,Speed decreases over speed bumps,經過減速帶時@ 我的車速會降低。,经过减速带时@ 我的车速会降低。,Quando passi l'incidente di percorso@ la velocità della mia macchina sarà diminuita.,Al pasar en el lomo reduce la velocidad de su coche.,Ao passar na lombada reduce a velocidade do seu carro.,когда вы переезжаете лежачий полицейскии@ скорость машины будет падать.,Kecepatan mobilmu akan berkurang jika melintasi polisi tidur.,段差プレートを通る時には車の速度が減ります。,Votre vitesse diminue lorsque vous passez sur un ralentisseur.,Auto verlangsamt sich auf der Fahrbahnschwelle.
+633,해골 맨홀 위를 지나면 비틀비틀거릴 거예요.,The car will lose balance over skull manholes.,如果從骷髅窨井上面經過就會變得搖搖晃晃。,如果从骷髅窨井上面经过就会变得摇摇晃晃。,Quando passi oltre il pozzetto dello scheletro@ sarà barcollato.,Al pasar por encima del pozo de visita de un esqueleto comenzará a tambalear,Ao passar por cima do poço de visita de um esqueleto começará a cambalear,если проедете через крышку люка (череп)@ то машина поедет ходуном,Mobil oleng jika melewati lubang tengkorak.,骸骨のマンホールの上を通ると、よたよたしてしまいます。,La voiture peut perdre le contrôle quand vous passez au-dessus d'une plaque d'égout squelette.,Bei Fahrt über Schädel-Mannloch gerät das Auto aus dem Gleichgewicht.
+634,앰뷸런스가 지나가면 다른 차들이 길을 비켜줘요.,When an ambulance passes by@ other cars will clear the way,急救車經過時其他的車會讓路。,急救车经过时其他的车会让路。,Le altre automobili si allontaneranno dalla strada quando passa l'ambulanza.,Cuando pasa una ambulancia los coches salen del camino.,Quando passa uma ambulância os carros saem do caminho.,когда проезжает скорая помощь@ машины уступят дорогу,Mobil lain akan memberi jalan jika ambulan lewat.,救急車が来ると、他の車が道をあけてくれます。,Les voitures s'écartent pour laisser passer l'ambulance.,Wenn eine Ambulanz vorbeifährt@ fahren andere Autos aus dem Weg.
+635,광고 차량에 충돌하면 광고 시청을 하게 된답니다.,When you crash into advertisement truck@ you have to watch an ad.,如果與廣告車輛碰撞@ 將會觀看廣告。,如果与广告车辆碰撞@ 将会观看广告。,Se colpisce contro l’auto pubblicitario@ guarderai la pubblicità.,Al golpear con el coche de propagación@ comenzará a ver los anuncios.,Ao bater com o carro de propagandas@ começará a assistir os anúncios.,если вы столкнетесь с рекламной машиной@ вам придется посмотреть рекламу,Iklan akan diperlihatkan jika menabrak mobil khusus iklan.,広告の車に衝突すると、広告を見る事になります。,Si vous entrez en collision avec une voiture de publicité@ vous devez regarder une publicité.,Wenn du gegen Werbe-LKW fährst@ musst du eine Werbung anschauen.
+636,게임 플레이 후 광고 시청을 하면 추가 보상을 받을 수 있어요.,Watch the ad after gameplay for additional rewards ,玩遊戲後如果觀看廣告@ 可獲得追加獎勵。,玩游戏后如果观看广告@ 可获得追加奖励。,Si puo ottenere il premio addizionale se guardi la pubblicità dopo aver fatto un gioco. ,Podrá obtener las recompensas adicionales@ viendo los anuncios después del juego@,Poderá obter as recompensas adicionais@ assistindo os anúncios após o jogo@ ,если после прохождения стадий просмотрите рекламу@ вы получите дополнительную награду.,Bonus tambahan dapat diperoleh jika menonton iklan setelah bermain game.,ゲームプレー後に広告を見ると、追加補償をもらえます。,Vous pouvez obtenir des récompenses supplémentaires si vous regardez des publicités après une partie.,Nach dem Anschuen einer Werbung erhält man zusätzliche Bonusse.
+637,키를 이용해서 자동차를 튜닝해보세요.,Use the keys to customize your car,利用KEY改裝汽車吧。,利用KEY整修汽车吧。,Metta a punto la tua macchina usando la chiave.,Ajuste su coche utilizando las llaves.,Ajuste o seu carro utilizando as chaves.,используя ключи тюнингуйте машины.,Cobalah men-tuning mobil menggunakan key.,鍵を使って自動車をチューニングしてみてください。,Essayez de personnaliser votre voiture avec des clés.,Mit Hilfe von Schlüsseln kannst du dein Auto individuell einrichten.
+638,자동차를 튜닝하면 더 쉽게 게임에서 승리할 수 있어요.,Customize your car for easier wins,如果整修汽車@ 可以更輕松地在遊戲中取勝。,如果整修汽车@ 可以更轻松地在游戏中取胜。,Se ti mette a punto la tua macchina@ puoi vincere più facilmente il gioco.,Ajustando su coche podrá ganar más fácilmente en el juego.,Ajustando o seu carro poderá ganhar mais facilmente no jogo.,если вы сделаете тюнинг@ у вас будет больше возможностей выиграть.,Kemenangan dalam game dapat diperoleh dengan mudah jika mobil di-tuning.,車をチューニングすると、もっと楽にゲームに勝利する事ができます。,En personnalisant votre voiture@ vous pouvez gagner plus facilement.,Richte dein Auto individuell ein@ um einfacher zu siegen.
+639,스테이지 모드에서 차근차근 실력을 키워 보세요.,Try Stage Mode to train yourself.,在闖關模式下穩紮穩打地增強實力吧。,在闯关模式下稳扎稳打地增强实力吧。,Cerca di migliorare le tue abilità piano piano nella modalità di livello,Aumente sus habilidades en el modo de práctica.,Aumente suas habilidades no modo estágio.,повышайте свой уровень проходя стадийную моду,Kembangkan kemampuan secara perlahan di mode stage.,ステージモードで着実に実力をつけてみてください。,Vous pouvez améliorer vos compétences en vous entraînant dans le mode Stage.,Versuche Stage-Modus@ um das Spiel zu üben.
+640,대전 모드에서 다른 유저와 대결을 펼쳐 보세요.,Compete with other users in VS Mode,0,在交战模式下与其他用户决斗吧。,Prova a combattere con un altro utente nella modalità di combattimento.,Encuentra a otros usuarios en el modo de combate.,Encontre com os outros usuários no modo combate.,попробуйте состязаться с другим партнером в моде состязаний,Cobalah bertempur dengan user lain di mode versus.,対戦モードで他のユーザーと対決してみてください。,Entrer dans le mode combat pour affronter des adversaires.,Spiele mit anderen Spielern im Kampf-Modus.
+641,무한 모드에서 최고의 기록을 달성해 보세요.,Try infinity Mode to get the highest score,在無限模式下達成最高的記錄吧。,在无限模式下达成最高的记录吧。,Ottieni il miglior record nella modalità infinita.,Obtenga su mejor registro en el modo infinito.,Obtenha o seu melhor registro no modo infinito.,попробуйте достичь высшего уровня в бесконечной моде.,Raihlah rekor tertinggi di mode infinite. ,無限モードで最高の記録を達成してみてください。,Vous pouvez obtenir des scores encore plus élevés dans le mode infini.,Versuche Grenzenlos-Modus@ um höchste Punkte zu erzielen.
+642,광고 시청 후 받는 추가 보상은 하루에 약 20번까지만 가능해요.,Additional rewards from watching the advertisement is possible up to 20 times a day,觀看廣告後獲得的追加獎勵限于一天約20次,观看广告后获得的追加奖励限于一天约20次,Il premio addizionale da ricevere dopo aver guardato la pubblicità@ è possibile circa fino a 20 volte al giorno.,El límite de las recompensas adicionales que recibas después de ver el anuncio son hasta 20 veces al día.,O limite das recompensas adicionais que você recebe depois de assistir o anúncio são até 20 vezes ao dia.,максимально вы можете получить 20 наград в день@ после просмотра рекламы,Bonus tambahan dapat diperoleh maksimal hanya 20 kali sehari setelah menonton iklan. ,広告視聴後に受け取る追加補償は1日に約20回のみ可能です。,On peut obtenir jusqu'à 20 récompenses par jour en regardant des publicités.,Zusäztliche Bonusse durch Werbunganschauen ist höchstens 20 mal pro Tag möglich.
+643,상점에서 광고 제거 상품을 구입할 수 있어요.,You can buy ads-free item from the shop,在商店可以購買廣告清除商品。,在商店可以购买广告清除商品。,È possibile acquistare un prodotto di rimozione della pubblicità dal negozio.,Podrá comparar en la tienda el paquete de eliminación de anuncios.,Poderá compar na loja o pacote de remoção de anúncios.,в маркете вы можете купить пакет для удаления реклам,Produk penghilang iklan dapat dibeli di toko.,ショップで広告除去商品が購入できます。,Vous pouvez acheter au shop l'item qui désactive les publicités.,Im Shop kannst du kostenfreie Items kaufen.
+644,상점에서 더 많은 키를 구입할 수 있어요.,You can buy more keys from the shop,在商店可以購買更多的KEY。,在商店可以购买更多的KEY。,È possibile acquistare più chiavi dal negozio.,En la tienda usted puede comprar más llaves.,Na loja você pode comprar mais chaves.,в маркете вы можете купить ключи,Kamu bisa beli key lebih banyak lagi di toko.,ショップでもっと多い鍵が購入できます。,Vous pouvez acheter au shop des clés supplémentaires.,Im Shop kannst du mehr Schlüsseln kaufen.
+645,멀리 갈수록 자동차 속도가 점점 빨라져요.,Further you go@ the faster the car gets,行駛得越遠@ 汽車的速度就會越來越快。,行驶得越远@ 汽车的速度就会越来越快。,Quando vai più lontano@ la velocità dell'auto andrà più veloce.,Cuanto más lejos@ el coche se queda con más velocidad.,Quanto mais longe@ o carro fica com mais velocidade.,чем дальше вы проедете@ тем скорость машины будет выше,Kecepatan mobil menjadi cepat jika pergi semakin jauh.,遠くいくほど車の速度がどんどん早くなります。,Au plus loin vous allez@ au plus la voiture devient rapide.,Je weiter du gehst@ desto schneller fährt dein Auto.
+646,좌우로 터치하여 장애물을 피하세요.,Evade obstacles by touching left and right,請通過左右觸摸迴避障礙物。,请通过左右触摸回避障碍物。,Tocca a sinistra ea destra per evitare gli ostacoli.,Evite los obstáculos tocando el lado izquierdo o derecho.,Evite obstáculos tocando o lado esquerdo ou direito.,передвигаясь налево и направо избегайте препятствия,Geser ke kanan & kiri untuk menghindari rintangan.,左右にタッチし障害物からよけてください。,Touchez à gauche et à droite pour éviter les obstacles.,Vermeide Hindernisse durch Links- und Rechtsdrücken der Taste.
+647,아이템을 획득하여 목표 점수를 채우면 클리어!!,Get the items to reach the target score and clear the stage,獲得道具並達到目標分數後Clear!!,获得道具并达到目标分数后Clear!!,Se acquisti articoli e riempite il punteggio di destinazione@ chiaro !!,¡Al golpear la meta de la puntuación obteniendo los items@ será completado !!,Ao bater a meta da pontuação obtendo os itens@ estará completado!!,приобретая айтем и наполняя баллы - будет пройдено!,Selesai jika mencapai poin target dengan memperoleh item!,アイテムを獲得し目標点数を果たせばクリアー！,Si vous atteignez le score final en obtenant les items@ vous pouvez accomplir la mission.,Erhalte Items@ um erforderliche Punktzahl zu erzielen und Modus abzuschließen.
+648,터치시에 오일이 감소돼요. 오일 아이템으로 부족한 오일을 충전할 수 있어요.,Oil decreases when touched. You can recharge your oil using oil items,觸摸時油會減少。可用加油道具補充不足的油。,触摸时油会减少。可用加油道具补充不足的油。,La benzina verrà ridotto quando si tocca. La mancanza di benzina può essere caricata con un articolo della benzina. ,Al tocar reduce el aceite. Si pierde el aceite@ puede cargar con el elemento de aceite.,Ao tocar reduce o óleo. Se ficar com falta de óleo@ poderá carregar com o item de óleo.,при нажатии отнимается масло. Айтем ойл - поможет вам заправить масло.,Oil berkurang saat di-tap. Oil yang kurang dapat diisi dengan item oil.,タッチするとオイルが減ります。アイルアイテムで足りないオイルをチャージできます。,Si vous touchez l'écran@ vous perdrez de l'essence. Vous pouvez remplir l'essence en obtenant l'Oil item.,Öl vermindert sich bei Berührung. Mit Hilfe von Öl-Items wird Öl erfüllt
+649,자동차가 균형을 못 잡을 땐 좌우로 빠르게 4번 터치하세요.,If the car loses balance@ tap left and right quickly four times,汽車失去均衡時@ 請左右快速地觸摸4次。,汽车失去均衡时@ 请左右快速地触摸4次。,Se la macchina non è equilibrata@ toccala 4 volte rapidamente verso sinistra e destra.,Si el coche no está equilibrado@ toque 4 veces rápidamente la izquierda y la derecha,Se o carro não está equilibrado@ toque 4 vezes rapidamente a esquerda e à direita,Если машина теряет равновесие то резко нажмите в обе стороны по 4 раза,Tap 4 kali ke kanan & kiri dengan cepat saat mobil kehilangan keseimbangan.,車がバランスを取れない場合は左右に早く4回タッチしてください。,Touchez 4 fois rapidement @ pour ne pas perdre l'équilibre de votre voiture.,Beim Ungleichgewicht schnell vier Mal die Taste drücken.
+650,위쪽으로 드래그하면 [부스터] 스킬이 발동돼요.,Slide up to use [Booster],向上拖動時[助推器]技能將啓動。,向上拖动时[助推器]技能将启动。,Se ti trascini verso l'alto@ verrà attivata l'abilità di [Booster].,Arrastrando hacia arriba@ se activará la habilidad [Impulsor],Arrastando para cima@ será ativada a habilidade [Impulsionador],если проведете вверх@ то будет включен режим [бустер],Skill [Booster] akan aktif jika ditarik ke atas.,上にドラッグすると「ブースター」スキルが発動します。,Si vous glissez vers le haut@ la compétence [Booster Éclair] est activée.,Durch Hochziehen wird [Verstärker] angewendet
+651,아래쪽으로 드래그하면 [휠] 스킬이 발동돼요.,Slide down to use [Wheel],向下拖動時[車輪]技能將啓動。,向下拖动时[车轮]技能将启动。,Se ti trascini verso il basso@ verrà attivata l'abilità di [Ruota].,Al arrastrar hacia abajo@ se activará la habilidad [Ruedas],Arrastando para baixo@ será ativada a habilidade [Pneus],если проведете вниз@ то будет включен режим [диск],Skill [Wheel] akan aktif jika ditarik ke bawah.,下にドラッグすると「ホイール」スキルが発動します。,Si vous glissez vers le bas@ la compétence [La roue écologique] est activée.,Durch Runterziehen wird [Rad] angewendet
+652,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+653,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+654,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+655,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+656,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+657,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+658,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+659,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+660,택시에 충돌해서 비틀비틀거릴 때 벽에 부딪히면 속도가 줄어들어요.,Your car will explode when hitting the wall while losing balance from crashing into cabs,與出租車碰撞後變得搖搖晃晃時@  如果撞在牆上@ 速度會降低。,与出租车碰撞后变得摇摇晃晃时@  如果撞在墙上@ 速度会降低。,Quando hai barcollato dopo la collisione da taxi@ se colpisce contro il muro@ la velocità sarà ridotta.  ,Si golpea la pared en el momento en que está tambaleando después de golpear un taxi@ reducirá su velocidad,Se bater na parede no momento que está cambaleando após bater um taxi@ reducirá a sua velocidade,при столкновении с такси@ машину будет вилять и если столкнетесь со стеной упадет скорость.,Kecepatan berkurang saat oleng jika menabrak tembok karena bertabrakan dengan taksi.,タクシーに衝突してよたよたする時に壁にぶつかると速度が減ります。,Faites attention à ne pas rentrer en collision avec un taxi. Votre voiture ralentira si elle heurte un mur suite à un déséquilibre.,Das Auto explodiert bei Fahrt gegen Wand@ verursacht durch Zusammenstoß mit Taxi.
+661,방지턱을 지날 때 내 차의 속도가 줄어들어요.,Speed decreases over speed bumps,經過減速帶時@ 我的車速會降低。,经过减速带时@ 我的车速会降低。,Quando passi l'incidente di percorso@ la velocità della mia macchina sarà diminuita.,Al pasar en el lomo reduce la velocidad de su coche.,Ao passar na lombada reduce a velocidade do seu carro.,когда вы переезжаете лежачий полицейскии@ скорость машины будет падать.,Kecepatan mobilmu berkurang saat melewati polisi tidur.,段差プレートを通る時には車の速度が減ります。,La vitesse de votre voiture diminue si elle passe sur un ralentisseur.,Auto verlangsamt sich auf der Fahrbahnschwelle.
+662,게임 플레이 후 광고 시청을 하면 추가 보상을 받을 수 있어요.,Watch the ad after gameplay for additional rewards ,玩遊戲後如果觀看廣告@ 可獲得追加獎勵。,玩游戏后如果观看广告@ 可获得追加奖励。,Si puo ottenere il premio addizionale se guardi la pubblicità dopo aver fatto un gioco. ,Podrá obtener las recompensas adicionales@ viendo los anuncios después del juego@,Poderá obter as recompensas adicionais@ assistindo os anúncios após o jogo@ ,если после прохождения стадий просмотрите рекламу@ вы получите дополнительную награду.,Bonus tambahan dapat diperoleh jika menonton iklan setelah bermain game.,ゲームプレー後に広告を見ると、追加補償をもらえます。,Vous pouvez obtenir des récompenses supplémentaires si vous regardez des publicités après une partie.,Nach dem Anschuen einer Werbung erhält man zusätzliche Bonusse.
+663,키를 이용해서 자동차를 튜닝해보세요.,Use the keys to customize your car,利用KEY改裝汽車吧。,利用KEY整修汽车吧。,Metta a punto la tua macchina usando la chiave.,Ajuste su coche utilizando las llaves.,Ajuste o seu carro utilizando as chaves.,используя ключи тюнингуйте машины.,Cobalah men-tuning mobil menggunakan key.,鍵を使って自動車をチューニングしてみてください。,Essayez de personnaliser votre voiture avec des clés.,Mit Hilfe von Schlüsseln kannst du dein Auto individuell einrichten.
+664,자동차를 튜닝하면 더 쉽게 게임에서 승리할 수 있어요.,Customize your car for easier wins,如果整修汽車@ 可以更輕松地在遊戲中取勝。,如果整修汽车@ 可以更轻松地在游戏中取胜。,Se ti mette a punto la tua macchina@ puoi vincere più facilmente il gioco.,Ajustando su coche podrá ganar más fácilmente en el juego.,Ajustando o seu carro poderá ganhar mais facilmente no jogo.,если вы сделаете тюнинг@ у вас будет больше возможностей выиграть.,Kemenangan dalam game dapat diperoleh dengan mudah jika mobil di-tuning.,車をチューニングすると、もっと楽にゲームに勝利する事ができます。,En personnalisant votre voiture@ vous pouvez gagner plus facilement.,Richte dein Auto individuell ein@ um einfacher zu siegen.
+665,스테이지 모드에서 차근차근 실력을 키워 보세요.,Try Stage Mode to train yourself.,在闖關模式下穩紮穩打地增強實力吧。,在闯关模式下稳扎稳打地增强实力吧。,Cerca di migliorare le tue abilità piano piano nella modalità di livello,Aumente sus habilidades en el modo de práctica.,Aumente suas habilidades no modo estágio.,повышайте свой уровень проходя стадийную моду,Kembangkan kemampuan secara perlahan di mode stage.,ステージモードで着実に実力をつけてみてください。,Vous pouvez améliorer vos compétences en vous entraînant au mode Stage.,Versuche Stage-Modus@ um das Spiel zu üben.
+666,대전 모드에서 다른 유저와 대결을 펼쳐 보세요.,Compete with other users in VS Mode,在交戰模式下與其他用戶決鬥吧。,在交战模式下与其他用户决斗吧。,Prova a combattere con un altro utente nella modalità di combattimento.,Encuentra a otros usuarios en el modo de combate.,Encontre com os outros usuários no modo combate.,попробуйте состязаться с другим партнером в моде состязаний,Cobalah bertempur dengan user lain di mode versus.,対戦モードで他のユーザーと対決してみてください。,Entrer dans le mode combat pour affronter des adversaires.,Spiele mit anderen Spielern im Kampf-Modus.
+667,무한 모드에서 최고의 기록을 달성해 보세요.,Try infinity Mode to get the highest score,在無限模式下達成最高的記錄吧。,在无限模式下达成最高的记录吧。,Ottieni il miglior record nella modalità infinita.,Obtenga su mejor registro en el modo infinito.,Obtenha o seu melhor registro no modo infinito.,попробуйте достичь высшего уровня в бесконечной моде.,Raihlah rekor tertinggi di mode infinite. ,無限モードで最高の記録を達成してみてください。,Vous pouvez obtenir des scores aussi élevés que possible en mode infini.,Versuche Grenzenlos-Modus@ um höchste Punkte zu erzielen.
+668,상점에서 광고 제거 상품을 구입할 수 있어요.,You can buy ads-free item from the shop,在商店可以購買廣告清除商品。,在商店可以购买广告清除商品。,È possibile acquistare un prodotto di rimozione della pubblicità dal negozio.,Podrá comparar en la tienda el paquete de eliminación de anuncios.,Poderá compar na loja o pacote de remoção de anúncios.,в маркете вы можете купить пакет для удаления реклам,Produk penghilang iklan dapat dibeli di toko.,ショップで広告除去商品が購入できます。,Vous pouvez acheter au shop l'item qui désactive les publicité.,Im Shop kannst du kostenfreie Items kaufen.
+669,상점에서 광고 제거 상품을 구입할 수 있어요.,You can buy ads-free item from the shop,在商店可以購買廣告清除商品。,在商店可以购买广告清除商品。,È possibile acquistare un prodotto di rimozione della pubblicità dal negozio.,Podrá comparar en la tienda el paquete de eliminación de anuncios.,Poderá compar na loja o pacote de remoção de anúncios.,в маркете вы можете купить пакет для удаления реклам,Produk penghilang iklan dapat dibeli di toko.,ショップで広告除去商品が購入できます。,Vous pouvez acheter au shop l'item qui désactive les publicité.,Im Shop kannst du kostenfreie Items kaufen.
+670,상점에서 더 많은 키를 구입할 수 있어요.,You can buy more keys from the shop,在商店可以購買更多的KEY。,在商店可以购买更多的KEY。,È possibile acquistare più chiavi dal negozio.,En la tienda usted puede comprar más llaves.,Na loja você pode comprar mais chaves.,в маркете вы можете купить ключи,Kamu bisa beli key lebih banyak lagi di toko.,ショップでもっと多い鍵が購入できます。,Vous pouvez acheter au shop des clés supplémentaires.,Im Shop kannst du mehr Schlüsseln kaufen.
+671,연승 시에 추가 키를 더 받을 수 있어요.,Receive more keys with more wins,連勝時可獲得追加KEY。,连胜时可获得追加KEY。,Avrai più chiave addizionale quando sei con le vittorie consecutive,En el caso de las victorias sucesivas@ podrá recibir más claves adicionales.,No caso das vitórias sucessivas@ poderá receber mais chaves adicionais.,многократная победа - больше ключей,Key tambahan dapat diperoleh saat menang berturut-turut.,連勝すると鍵を追加でもらえます。,Si vous gagnez successivement@ vous pouvez obtenir plus de clés.,Du erhälst mehr Schlüsseln durch Siegesserie
+672,연패하면 할수록 키를 더 적게 받는답니다.,Receive less keys with consecutive losses,連敗次數越多@ 獲得的KEY就越少。,连败次数越多@ 获得的KEY就越少。,Avrai meno chiave quando sei con le sconfitte consecutive.,Al sufrir una serie de derrotas recibirá pocas cantidades de llaves.,Ao sofrer uma série de derrotas irá receber poucas quantidades de chaves.,последовательное поражение - меньше ключей,Kamu mendapatkan lebih sedikit key saat kalah berturut-turut.,連敗すると鍵を少なくもらえます。,Si vous perdez successivement@ vous recevez moins de clés.,Du erhälst weniger Schlüsseln durch Niederlagenserie.
+673,좌우로 터치하여 장애물을 피하세요.,Evade obstacles by touching left and right,請通過左右觸摸迴避障礙物。,请通过左右触摸回避障碍物。,Tocca a sinistra ea destra per evitare gli ostacoli.,Evite los obstáculos tocando el lado izquierdo o derecho.,Evite obstáculos tocando o lado esquerdo ou direito.,передвигаясь налево и направо избегайте препятствия,Hindarilah rintangan dengan menggeser ke kanan & kiri.,左右にタッチし障害物からよけてください。,Touchez à gauche et à droite pour éviter les obstacles.,Vermeide Hindernisse durch Links- und Rechtsdrücken der Taste.
+674,아이템을 획득하여 목표 점수를 채우면 클리어!!,Get the items to reach the target score and clear the stage,獲得道具並達到目標分數後Clear!!,获得道具并达到目标分数后Clear!!,Se acquisti articoli e riempite il punteggio di destinazione@ clear!!,¡Al golpear la meta de la puntuación obteniendo los items@ será completado !!,Ao bater a meta da pontuação obtendo os itens@ estará completado!!,приобретая айтем и наполняя баллы - будет пройдено!,Selesai jika mencapai poin target dengan memperoleh item!,アイテムを獲得し目標点数を果たせばクリアー！,Grâce aux items vous pouvez cumuler les points@ et ainsi remplir la mission.,Erhalte Items@ um erforderliche Punktzahl zu erzielen und Modus abzuschließen.
+675,터치시에 오일이 감소돼요. 오일 아이템으로 부족한 오일을 충전할 수 있어요.,Oil decreases when touched. You can recharge your oil using oil items,觸摸時油會減少。可用加油道具補充不足的油。,触摸时油会减少。可用加油道具补充不足的油。,La benzina verrà ridotto quando si tocca. La mancanza di benzina può essere caricata con un articolo della benzina. ,Al tocar reduce el aceite. Si pierde el aceite@ puede cargar con el elemento de aceite.,Ao tocar reduce o óleo. Se ficar com falta de óleo@ poderá carregar com o item de óleo.,при нажатии отнимается масло. Айтем ойл - поможет вам заправить масло.,Oil berkurang saat di-tap. Oil yang kurang dapat diisi dengan item oil.,タッチするとオイルが減ります。 アイルアイテムで足りないオイルをチャージできます。,Si vous touchez l'écran@ vous perdrez de l'essence. Vous pouvez remplir l'essence en obtenant l'Oil item.,Öl vermindert sich bei Berührung. Mit Hilfe von Öl-Items wird Öl erfüllt
+676,자동차가 균형을 못 잡을 땐 좌우로 빠르게 4번 터치하세요.,If the car loses balance@ tap left and right quickly four times,汽車失去均衡時@ 請左右快速地觸摸4次。,汽车失去均衡时@ 请左右快速地触摸4次。,Se la macchina non è equilibrata@ toccala 4 volte rapidamente verso sinistra e destra.,Si el coche no está equilibrado@ toque 4 veces rápidamente la izquierda y la derecha,Se o carro não está equilibrado@ toque 4 vezes rapidamente a esquerda e à direita,Если машина теряет равновесие то резко нажмите в обе стороны по 4 раза,Tap 4 kali ke kanan & kiri dengan cepat saat mobil kehilangan keseimbangan.,車がバランスを取れない場合は左右に早く4回タッチしてください。,Touchez 4 fois rapidement@ pour ne pas perdre le contrôle de votre voiture.,Beim Ungleichgewicht schnell vier Mal die Taste drücken.
+677,위쪽으로 드래그하면 [부스터] 스킬이 발동돼요.,Slide up to use [Booster],向上拖動時[助推器]技能將啓動。,向上拖动时[助推器]技能将启动。,Se ti trascini verso l'alto@ verrà attivata l'abilità di [Booster].,Arrastrando hacia arriba@ se activará la habilidad [Impulsor],Arrastando para cima@ será ativada a habilidade [Impulsionador],если проведете вверх@ то будет включен режим [бустер],Skill [Booster] akan aktif jika ditarik ke atas.,上にドラッグすると「ブースター」スキルが発動します。,Si vous faites glisser votre doigt vers le haut@ la compétence [Booster] est activée.,Durch Hochziehen wird [Verstärker] angewendet
+678,아래쪽으로 드래그하면 [휠] 스킬이 발동돼요.,Slide down to use [Wheel],向下拖動時[車輪]技能將啓動。,向下拖动时[车轮]技能将启动。,Se ti trascini verso il basso@ verrà attivata l'abilità di [Ruota].,Al arrastrar hacia abajo@ se activará la habilidad [Ruedas],Arrastando para baixo@ será ativada a habilidade [Pneus],если проведете вниз@ то будет включен режим [диск],Skill [Wheel] akan aktif jika ditarik ke bawah.,下にドラッグすると「ホイール」スキルが発動します。,Si vous faites glisser votre doigt vers le bas@ la compétence [Roue] est activée.,Durch Runterziehen wird [Rad] angewendet
+679,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+680,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+681,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+682,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+683,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+684,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+685,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+686,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+687,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+688,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+689,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+690,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+691,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+692,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+693,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+694,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+695,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+696,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+697,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+698,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+699,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+700,광고 보고 추가 보상받기,Additional reward,追加獎勵,追加奖励,Premio addizionale ,Recibir más compensaciones,Receber mais compensações,доп. приз,Bonus tambahan,追加補償,Plus de récompenses,Zusatzbonusse
+701,네트워크에 연결되어있지 않아요. 다시 시도하시겠습니까?,Network disconnected. Try again?,網絡未連接。要重試嗎?,网络未连接。要重试吗?,Non sono collegati alla rete. Vuoi provare di nuovo?,Sin conexión. ¿Quisiera intentarlo de nuevo?,Sem conexão. Gostaria de tentar de novo?,Нет подключения к сети. Повторить заново?,Tidak terhubung ke jaringan. Ingin coba kembali?,ネットワークに接続されていません。 再び試みてみますか？,Pas de connection. Voulez-vous essayer à nouveau?,Netzwerk nicht verfügbar. Erneut versuchen?
+702,네트워크에 연결되어있지 않아요. 게임을 종료하시겠습니까?,Network disconnected. End game?,網絡未連接。要結束遊戲嗎?,网络未连接。要结束游戏吗?,Non sono collegati alla rete. Vuoi chiudere il gioco? ,Sin conexión. ¿Está seguro de que desea salir del juego?,Sem conexão. Tem certeza de que deseja sair do jogo?,Нет подключения к сети. Хотите выйти с игры?,Tidak terhubung ke jaringan. Ingin mengakhiri game?,ネットワークに接続されていません。 ゲームを終了しますか？,Pas de connection. Êtes-vous sûr(e) de vouloir quitter le jeu?,Netzwerk nicht verfügbar. Spiel beenden?
+703,게임을 종료할까요?,Quit game?,要結束遊戲嗎?,要结束游戏吗?,Vuoi chiudere il gioco? ,¿Quieres salir del juego?,Você quer sair do jogo?,закончить игру?,Akhiri game?,ゲームを終了しますか？,Voulez-vous fermer le jeu?,Spiel beenden?
+704,예,Yes,是,是,Sì,Sí,Sim,да,Ya,はい,Oui,Ja
+705,아니오,No ,不是,不是,No,No,Não,нет,Tidak,いいえ,Non,Nein
+706,확인,Confirm,確認,确认,Conferma,Confirmar,Confirmar,подтвердить,OK,確認,Confirmer,Bestätigen
+707,취소,Cancel,取消,取消,Cancellazione,Cancelar,Cancelar,отменить,Batal,キャンセル,Annuler,Widerrufen
+708,변경,Change,變更,变更,Cambiamento,Modificar,Modificar,изменить,Ubah,変更,Changer,Ändern
+709,포기하시겠습니까? ,Give up?,要放棄嗎? ,要放弃吗? ,Vuoi rinunciare?,¿Estás seguro de que quieres renunciar?,Tem certeza de que quer desistir?,сдаетесь?,Ingin menyerah?,あきらめますか？,Voulez-vous abandonner?,Möchten Sie aufgeben?
+710,stop,Stop,stop,stop,Fermo,Parar,Parar,стоп,Stop,stop,Arrêter,Halt
+711,clear,Clear,clear,clear,Cancellare,Completada,Completado,пройдено,Selesai,clear,Succès,Abgeschlossen
+712,fail,Fail,fail,fail,Fallire,Fallada,Falhado,провал,Gagal,fail,Échec,gescheitert
+713,wifi 상태에서 다운로드 받으시는 것을 권장합니다.,We recommend Wi-Fi network connection for download,建議在wifi狀態下下載。,建议在wifi状态下下载。,Ti consiglia di scaricare da uno stato wifi.,Es recomendable descargar en la conexión del wifi.,É recomendável fazer o download na conexão do wifi.,желательно скачать через вай-фай,Disarankan untuk men-download di jaringan Wifi.,wifi状態でダウンロードする事をおすすめします。,Nous vous recommandons de télécharger le jeu quand vous avez de la connection wifi,Downloaden Sie am besten im WIFI-Modus.
+714,이전 스테이지를 먼저 클리어 하세요.,Clear the previous stages first.,請先Clear前一關。,请先Clear前一关。,Cancella prima il livello precedente.,Acabe primero la etapa anterior.,Acabe primeiro o estágio anterior.,пройдите предыдущий уровень,Selesaikan terlebih dahulu stage sebelumnya.,以前のステージを先にクリアーしてください。,Accomplissez d'abord la mission précédente.,Bitte vorherige Stufe abschließen.
+715,키가 부족해요.,Insufficient keys,KEY不足。,KEY不足。,In mancanza della chiave. ,Llaves insuficientes.,Chaves insuficientes.,не хватает ключей,Key tidak cukup.,鍵が足りません。,Il n'y a pas assez de clés.,mehr Schlüssel nötig.
+716,{0}스테이지를  클리어 하세요.,Clear {0} stage,請Clear {0}關。,请Clear {0}关。,Si prega di cancellare {0} livello,Complete la etapa {0}.,Complete o estágio {0}.,пройти игру {0},Selesaikanlah stage {0},{0}ステージをクリアーしてください。,Complétez la mission {0}.,Bitte Stufe {0} abschließen.
+717,넌 할 수 있어!!,You can do this!,你可以做到!!,你可以做到!!,Puoi farlo!!,¡Tú puedes!,Você consegue!,Ты сможешь это !!!,Kamu pasti bisa!!,あなたならできます！,Bon courage! Vouz pouvez le faire!,Du kannst es!
+718,아이템,Item,道具,道具,Articolo,Artículo,Item,айтем,Item,アイテム,Item,Item
+719,오일,Oil,油,油,Benzina,Aceite,Óleo,масло,Oil,オイル,Essence,Öl
+720,제한 시간,Time,時間,时间,Tempo,Tiempo,Tempo,время,Waktu,時間,Temps,Zeit
+721,MAX,Max,Max,Max,Massimo,Máximo,Máximo,Максимально,Max,Max,Max.,Max
+722,MAX LEVEL,Max Level,Max Level,Max Level,Livello Massimo,Nivel Máximo,Nível Máximo,максимальный уровень,Level Max,Max Level, Niveau max.,Max-Level
+723,네트워크에 연결되어있지 않아요.,Network disconnected.,網絡未連接。,网络未连接。,Non sono collegati alla rete.,Sin conexión.,Sem conexão.,Нет подключения к сети.,Tidak terhubung ke jaringan.,ネットワークに接続されていません。,Pas de connection.,Netzwerk nicht verfügbar.
+724,네트워크에 연결되어 있지않으면@ KEY를 받을 수 없어요.,Not being connected to the network@ you will not be able to receive your KEYs.,若未連接網絡則無法獲得KEY。,若未连接网络@无法获得KEY。,네트워크에 연결되어있지 않으면 키 보상을 받을 수 없어요.,네트워크에 연결되어있지 않으면 키 보상을 받을 수 없어요.,네트워크에 연결되어있지 않으면 키 보상을 받을 수 없어요.,Вы не сможете получить KEY без подключения к интернету.,KEY tidak dapat diperoleh jika tidak terhubung ke jaringan.,ネットワークに接続していない場合、KEYをもらえません。,Sans connexion vous ne pouvez pas recevoir de KEY.,KEY kann nur gegeben werden@ wenn Sie mit dem Netzwerk verbunden sind.
+725,대전모드에서는 모든 스킬 레벨이 3레벨로 제한됩니다. ,All skill levels are limited to the third level in Rival Mode.,在交戰模式中所有技能級別以3級為限。,在交战模式中所有技能级别以3级为限。,All skill levels are limited to the third level in Rival Mode.,All skill levels are limited to the third level in Rival Mode.,All skill levels are limited to the third level in Rival Mode.,В состязание все способности понижаются до 3 уровня.,Semua level skill akan dibatasi maksimum level 3 untuk Versus Mode.,対戦モードでは全スキルレベルがレベル3に制限されます。 ,Au Combat mode@ tous les niveaux de compétence se limitent à 3 niveaux.,Bei Kampfmodus sind alle Skill Levels auf Level 3 limitiert.
+726,네트워크를 확인하세요.,Check your network.,請確認網絡。,请确认网络。,o,o,o,Проверьте интернет-соединение.,Periksalah jaringan.,ネットワークを確認してください。,Veuillez vérifier votre connexion.,Überprüfen Sie Ihr Netzwerk.
+727,구매완료,completed,購買完成,购买完成,completed,completed,completed,Куплено,Berhasil,購入完了,Achat terminé,Abgeschlossen.
+728,게임을 지우면 데이터가 일부 사라질 수 있어요. 그 전에 설정에서 저장 버튼을 눌러주세요.,If you delete the game@ some of the data may disappear. Please save it in Settings.,若卸載遊戲可能部分數據會丟失。請於卸載前在設置裏點擊保存按鈕。,若卸载游戏可能部分数据会丢失。请于卸载前在设置里点击保存按钮。,o,o,o,Если вы удалите игру@ то все ваши данные могут исчезнуть. Перед тем@ как удалить@ нажмите на кнопку сохранить в настройках.,Sebagian data dapat hilang jika game dihapus. Tekanlah tombol Simpan sebelum menghapus.,ゲームを削除すると一部のデータが消失される恐れがあります。その前に設定の保存ボタンを押してください。,Si vous effacez la partie toutes les données peuvent disparaître. Veuillez appuyer au préalable sur le bouton de sauvegarde dans les paramètres.,Wenn Sie das Spiel löschen@ werden die Daten möglicherweise teilweise gelöscht. Drücken Sie davor die Save-Taste bei der Einstellung.
+729,준비된 광고가 없습니다.,No ads are ready.,沒有準備好的廣告。,没有准备好的广告。,o,o,o,Нет подходящей рекламы.,Belum ada iklan yang tersedia.,用意された広告がありません。 ,Il n'y a pas de publicité disponible.,Es gibt keine vorbereitete Werbung.
+730,구매복원 할 항목이 없습니다.,No items to restore purchase.,沒有要恢復購買的項目。,没有要恢复购买的项目。,No items to restore purchase.,No items to restore purchase.,No items to restore purchase.,У вас нет вещей для восстановления.,Tidak ada item tersedia untuk pemulihan restore purchase.,購入復元する項目がありません。,Il n'y a pas d'article à restaurer.,Es gibt keine Artikel zum Wiederherstellen des Kaufs.
+731,완료되었습니다.,Completed,已完成。,已完成。,o,o,o,Завершено,Telah selesai.,完了しました。 ,Terminé,Abgeschlossen.
+732,출석체크,Daily stamps,簽到,签到,o,o,o,Проверка посещаемости.,Check-in,出席チェック,Confirmation de presence,Anwesenheitskontrolle
+733,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+734,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+735,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+736,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+737,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+738,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+739,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+740,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+741,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+742,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+743,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+744,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+745,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+746,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+747,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+748,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+749,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+750,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+751,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+752,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+753,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+754,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+755,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+756,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+757,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+758,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+759,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+760,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+761,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+762,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+763,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+764,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+765,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+766,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+767,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+768,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+769,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+770,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+771,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+772,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+773,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+774,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+775,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+776,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+777,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+778,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+779,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+780,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+781,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+782,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+783,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+784,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+785,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+786,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+787,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+788,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+789,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+790,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+791,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+792,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+793,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+794,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+795,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+796,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+797,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+798,ㅁ,o,o,o,o,o,o,o,o,o,o,o
+799,ㅁ,o,o,o,o,o,o,o,o,o,o,o

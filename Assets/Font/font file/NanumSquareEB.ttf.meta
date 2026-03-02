@@ -1,0 +1,22 @@
+fileFormatVersion: 2
+guid: dfb8a60e1b76c5949bd9208a1f74d290
+timeCreated: 1477618048
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - NanumSquare
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: a98f63ba73879a04aaa8a2d956cb887a, type: 3}
+  - {fileID: 12800000, guid: 0335da9bac883274dbe44e78aaa57009, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

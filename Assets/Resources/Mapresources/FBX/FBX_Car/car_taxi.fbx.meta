@@ -1,0 +1,114 @@
+fileFormatVersion: 2
+guid: 4eccc86628c0dcc49b3ec5f7125fe57f
+timeCreated: 1507964194
+licenseType: Free
+ModelImporter:
+  serializedVersion: 19
+  fileIDToRecycleName:
+    100000: //RootNode
+    100002: Text_taxi
+    100004: top_sign
+    100006: Wheel_FL
+    100008: Wheel_FR
+    100010: Wheel_RL
+    100012: Wheel_RR
+    100014: WRC_4
+    400000: //RootNode
+    400002: Text_taxi
+    400004: top_sign
+    400006: Wheel_FL
+    400008: Wheel_FR
+    400010: Wheel_RL
+    400012: Wheel_RR
+    400014: WRC_4
+    2300000: Text_taxi
+    2300002: top_sign
+    2300004: Wheel_FL
+    2300006: Wheel_FR
+    2300008: Wheel_RL
+    2300010: Wheel_RR
+    2300012: WRC_4
+    3300000: Text_taxi
+    3300002: top_sign
+    3300004: Wheel_FL
+    3300006: Wheel_FR
+    3300008: Wheel_RL
+    3300010: Wheel_RR
+    3300012: WRC_4
+    4300000: Wheel_RL
+    4300002: Wheel_FL
+    4300004: Wheel_FR
+    4300006: Wheel_RR
+    4300008: WRC_4
+    4300010: top_sign
+    4300012: Text_taxi
+  materials:
+    importMaterials: 1
+    materialName: 0
+    materialSearch: 1
+  animations:
+    legacyGenerateAnimations: 4
+    bakeSimulation: 0
+    resampleCurves: 1
+    optimizeGameObjects: 0
+    motionNodeName: 
+    rigImportErrors: 
+    rigImportWarnings: 
+    animationImportErrors: 
+    animationImportWarnings: 
+    animationRetargetingWarnings: 
+    animationDoRetargetingWarnings: 0
+    animationCompression: 1
+    animationRotationError: 0.5
+    animationPositionError: 0.5
+    animationScaleError: 0.5
+    animationWrapMode: 0
+    extraExposedTransformPaths: []
+    clipAnimations: []
+    isReadable: 1
+  meshes:
+    lODScreenPercentages: []
+    globalScale: 1
+    meshCompression: 0
+    addColliders: 0
+    importBlendShapes: 1
+    swapUVChannels: 0
+    generateSecondaryUV: 0
+    useFileUnits: 1
+    optimizeMeshForGPU: 1
+    keepQuads: 0
+    weldVertices: 1
+    secondaryUVAngleDistortion: 8
+    secondaryUVAreaDistortion: 15.000001
+    secondaryUVHardAngle: 88
+    secondaryUVPackMargin: 4
+    useFileScale: 1
+  tangentSpace:
+    normalSmoothAngle: 60
+    normalImportMode: 0
+    tangentImportMode: 3
+  importAnimation: 1
+  copyAvatar: 0
+  humanDescription:
+    serializedVersion: 2
+    human: []
+    skeleton: []
+    armTwist: 0.5
+    foreArmTwist: 0.5
+    upperLegTwist: 0.5
+    legTwist: 0.5
+    armStretch: 0.05
+    legStretch: 0.05
+    feetSpacing: 0
+    rootMotionBoneName: 
+    rootMotionBoneRotation: {x: 0, y: 0, z: 0, w: 1}
+    hasTranslationDoF: 0
+    hasExtraRoot: 0
+    skeletonHasParents: 1
+  lastHumanDescriptionAvatarSource: {instanceID: 0}
+  animationType: 0
+  humanoidOversampling: 1
+  additionalBone: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

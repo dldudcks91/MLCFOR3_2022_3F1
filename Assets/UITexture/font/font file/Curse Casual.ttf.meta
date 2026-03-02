@@ -1,0 +1,21 @@
+fileFormatVersion: 2
+guid: 52a92e1f567dbf540902c1d2a9b9fe4f
+timeCreated: 1481772992
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontNames:
+  - Curse Casual
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 18f97b82c114adc4aa38e97bb6e1ebef, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,23 @@
+fileFormatVersion: 2
+guid: 875d0b47cf1d2b24d94929f6133547cb
+timeCreated: 1510631302
+licenseType: Free
+TrueTypeFontImporter:
+  serializedVersion: 4
+  fontSize: 16
+  forceTextureCase: -2
+  characterSpacing: 0
+  characterPadding: 1
+  includeFontData: 1
+  fontName: WebSubsetFont_Namsan
+  fontNames:
+  - WebSubsetFont_Namsan
+  fallbackFontReferences:
+  - {fileID: 12800000, guid: 7847e0156b275dc4dbfb90fe55cce7fc, type: 3}
+  - {fileID: 12800000, guid: 0a24f6d9acf8c3a4e984e590fcd944c4, type: 3}
+  customCharacters: 
+  fontRenderingMode: 0
+  ascentCalculationMode: 1
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

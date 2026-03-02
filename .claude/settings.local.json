@@ -1,0 +1,7 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wc -l /c/Users/82109/Downloads/MLCfor3_3f1/MLCfor3_3f1/Assets/Scripts/*.cs)"
+    ]
+  }
+}
