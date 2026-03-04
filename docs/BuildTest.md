@@ -33,6 +33,9 @@
 
 - [ ] 상점 팝업(`ShopPopup`) 열기/닫기, 구매 버튼 반응
 - [ ] 설정 팝업(`OptionPage`) BGM/SFX 토글 저장·반영
+- [ ] 설정 팝업(`OptionPage`) 조작 방식 토글(버튼 ↔ 조이스틱) — 버튼 이미지 전환 확인
+- [ ] 인게임 진입 시 선택한 조작 방식에 맞게 LeftBtn/RightBtn 또는 VirtualJoystick만 활성화되는지 확인
+- [ ] VirtualJoystick GameObject가 InGame 씬에 존재하는지 확인 (Start()에서 자동 등록 — Inspector 할당 불필요)
 - [ ] 스테이지 버튼(`StageBtn`) 잠금/해제 표시 정상
 - [ ] 숫자 UI(키머니, 점수, 연료, 타이머) 표시 정상
 

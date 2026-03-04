@@ -165,13 +165,29 @@ Assets/Resources/Mapresources/Prefabs/
 
 | 폴더/파일 | 내용 |
 |-----------|------|
-| `UI/Button/` | 버튼 인터랙션 스크립트 |
+| `UI/Button/` | 버튼 인터랙션 스크립트 (LeftBtn, RightBtn, VirtualJoystick 포함) |
 | `UI/Garage/` | 차고 화면 UI 컴포넌트 |
 | `UI/NumericalValue/` | 숫자 표시 (점수, 재화 등) |
 | `UI/Popup/` | 공통 팝업 UI |
 | `UI/StateUI/` | 체력/연료/시간 상태 표시 HUD |
 | `UI/ComboUI.cs` | 콤보 카운터 표시 |
 | `UI/HudObject.cs` | 인게임 HUD 요소 |
+
+**인게임 조작 입력:**
+
+| 스크립트 | 조작 방식 | 비고 |
+|----------|-----------|------|
+| `UI/Button/LeftBtn.cs` / `RightBtn.cs` | 화면 좌/우 탭 버튼 | 기존 방식 |
+| `UI/Button/VirtualJoystick.cs` | 가상 조이스틱 드래그 | `LocalDatabase._IsControlMode == 2` 일 때 활성 |
+
+> **VirtualJoystick Inspector 설정 (InGame 씬)**
+> - `VirtualJoystick` 오브젝트에 컴포넌트 부착 후 아래 3개 필드 할당 필요:
+>   - `_joystickVisual` : JoystickVisual GameObject (평소 비활성)
+>   - `_background`    : JoystickVisual > Background RectTransform
+>   - `_handle`        : JoystickVisual > Background > Handle RectTransform ← **반드시 Background 자식**
+> - `_player` 필드는 Inspector 할당 불필요 — `GameManager.AddPlayerHud()`에서 런타임 주입됨
+> - `GameManager._virtualJoystick` 필드는 Inspector 할당 불필요 — `VirtualJoystick.Start()`에서 자기 자신을 GameManager에 등록함
+> - 비주얼 오브젝트 없어도 입력 로직은 동작 (null 가드 처리됨) — 테스트 시 생략 가능
 
 **주요 페이지 스크립트:**
 
