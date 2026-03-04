@@ -1967,7 +1967,8 @@ public class GameManager : MonoSingleton<GameManager>
 
         //  오일
         //_playerinfoUI.SetfuelUI(_CurFuel, _MaxFuel);
-        _playerskillUI.SetInvincibilityUI(CurInvincibility, MaxInvincibilityVal);
+        if (_playerskillUI != null)
+            _playerskillUI.SetInvincibilityUI(CurInvincibility, MaxInvincibilityVal);
     }
 
     void BlankMapGenerator(int count)
@@ -4800,6 +4801,22 @@ public class GameManager : MonoSingleton<GameManager>
 
         _playerskillUI = temp_playerskillui;
         _PlayerAI._playerskillUI = temp_playerskillui;
+
+        // AI_Player.Start()가 GameManager.Start()보다 늦게 실행될 경우를 대비해
+        // _playerskillUI/_HudUIObj 의존 초기화를 여기서 보장
+        _playerskillUI.SetInvincibilityUI(CurInvincibility, MaxInvincibilityVal);
+
+        if (UserDataManager.instance._UserInfo._BoosterLevel == 0)
+            temp_playerskillui._OriOil.SetActive(false);
+        if (UserDataManager.instance._UserInfo._SlowLevel == 0)
+            temp_playerskillui._BlkOil.SetActive(false);
+
+        // 플레이어가 런타임에 스폰되므로 VirtualJoystick에 _player를 여기서 주입
+        if (_virtualJoystick != null)
+        {
+            _virtualJoystick._player = _PlayerAI;
+            _virtualJoystick.Init();
+        }
     }
 
     public void GetItemEffect(Item item, Vector3 pos, bool IsFeverver)
@@ -4987,7 +5004,8 @@ public class GameManager : MonoSingleton<GameManager>
 
     public void ApplyControlMode()
     {
-        // VirtualJoystick이 씬에 없으면 항상 버튼 모드로 동작
+        if (_virtualJoystick == null)
+            _virtualJoystick = FindObjectOfType<VirtualJoystick>(true); // inactive 포함 탐색
         bool isJoystick = LocalDatabase.instance._IsControlMode == 2 && _virtualJoystick != null;
         if (_leftBtn != null) _leftBtn.gameObject.SetActive(!isJoystick);
         if (_rightBtn != null) _rightBtn.gameObject.SetActive(!isJoystick);

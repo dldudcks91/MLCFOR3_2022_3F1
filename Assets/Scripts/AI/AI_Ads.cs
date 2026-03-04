@@ -70,13 +70,15 @@ public class AI_Ads : AI_Enemy
 
     void ShowADs()
     {
+        // TODO: 광고 SDK 연결 후 아래 주석 해제
+        // 현재 광고 미연결 상태 — 충돌 효과(시간 감소, ACCIDENT)만 적용하고 게임 계속 진행
+        return;
+
         if (NetworkManager.instance.CheckNetwork())
         {
             _IsWatched = true;
             _gameManagerInstance._IsGamePlaying = false;
             _gameManagerInstance._IsGameStop = true;
-
-            
 
             //SoundManager.instance._bgmStorage1.volume = 0;
             //SoundManager.instance._bgmStorage2.volume = 0;

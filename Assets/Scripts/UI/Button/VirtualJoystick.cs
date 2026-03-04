@@ -23,6 +23,7 @@ public class VirtualJoystick : MonoBehaviour, IPointerDownHandler, IDragHandler,
     void Start()
     {
         _gameManagerInstance = GameManager.instance;
+        _gameManagerInstance._virtualJoystick = this;
         if (_joystickVisual != null)
             _joystickVisual.SetActive(false);
     }
