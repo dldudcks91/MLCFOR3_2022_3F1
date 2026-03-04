@@ -673,7 +673,10 @@ public class GameManager : MonoSingleton<GameManager>
         {
             //  무적 스킬
             if (UserDataManager.instance._UserInfo._BoosterLevel == 0)
-                _PlayerAI._HudUIObj.GetComponent<PlayerSkillUI>()._OriOil.SetActive(false); //  UI를 보이지 않음
+            {
+                if (_PlayerAI._HudUIObj != null)
+                    _PlayerAI._HudUIObj.GetComponent<PlayerSkillUI>()._OriOil.SetActive(false); //  UI를 보이지 않음
+            }
             else
                 InvincibilityOffset = GameDataManager.instance._BoosterSkillData[UserDataManager.instance._UserInfo._BoosterLevel]._fvalue;
 
@@ -683,7 +686,10 @@ public class GameManager : MonoSingleton<GameManager>
 
             //  슬로우 스킬
             if (UserDataManager.instance._UserInfo._SlowLevel == 0)
-                _PlayerAI._HudUIObj.GetComponent<PlayerSkillUI>()._BlkOil.SetActive(false); //  UI를 보이지 않음
+            {
+                if (_PlayerAI._HudUIObj != null)
+                    _PlayerAI._HudUIObj.GetComponent<PlayerSkillUI>()._BlkOil.SetActive(false); //  UI를 보이지 않음
+            }
             else
                 BreakOffset = GameDataManager.instance._SlowSkillData[UserDataManager.instance._UserInfo._SlowLevel]._fvalue;
 
@@ -4046,6 +4052,7 @@ public class GameManager : MonoSingleton<GameManager>
     //  광고용 함수들
     public LeftBtn _leftBtn;
     public RightBtn _rightBtn;
+    public VirtualJoystick _virtualJoystick;
 
     //public NLeftBtn _nleftBtn;
     //public NRightBtn _nrightBtn;
@@ -4970,13 +4977,27 @@ public class GameManager : MonoSingleton<GameManager>
         if (GameInfoManager.instance._GameMode == GameMode.MULTIPLAY)
             _IsMultiStart = true;
 
+        try { ApplyControlMode(); }
+        catch (System.Exception e) { Debug.LogError("[GameStart] ApplyControlMode error: " + e.Message); }
+
         GameInfoManager.instance._IsPause = false;
         _BackGround.SetActive(false);
         _IsGamePlaying = true;
     }
 
+    public void ApplyControlMode()
+    {
+        // VirtualJoystick이 씬에 없으면 항상 버튼 모드로 동작
+        bool isJoystick = LocalDatabase.instance._IsControlMode == 2 && _virtualJoystick != null;
+        if (_leftBtn != null) _leftBtn.gameObject.SetActive(!isJoystick);
+        if (_rightBtn != null) _rightBtn.gameObject.SetActive(!isJoystick);
+        if (_virtualJoystick != null) _virtualJoystick.gameObject.SetActive(isJoystick);
+    }
+
     public void BtnReset()
     {
+        if (_virtualJoystick != null)
+            _virtualJoystick.ResetInfo();
         _leftBtn.ResetInfo();
         _rightBtn.ResetInfo();
 

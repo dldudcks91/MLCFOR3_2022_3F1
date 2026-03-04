@@ -2,14 +2,6 @@
 using System.Collections.Generic;
 using UnityEngine;
 
-#if !UNITY_EDITOR && UNITY_ANDROID
-using GooglePlayGames.BasicApi.Multiplayer;
-
-#elif !UNITY_EDITOR && UNITY_IOS
-
-#elif UNITY_EDITOR
-
-#endif
 
 using UnityEngine.SceneManagement;
 
