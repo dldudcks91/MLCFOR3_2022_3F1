@@ -56,20 +56,19 @@ public class VT_GameData : MonoSingleton<VT_GameData>
         Read_GameData("cartype");
         Read_GameData("stage");
         Read_GameData("weight");
-        Read_GameData("ObjectCnt");
+        Read_GameData("objectcnt");
         Read_GameData("carpassive");
         Read_GameData("carpassiveprob");
         Read_GameData("blockgroup");
         Read_GameData("obstacle");
         Read_GameData("itemprop");
         Read_GameData("oilprop");
-        Read_GameData("StageMapPos");
-        Read_GameData("LoadingTip");
-        Read_GameData("StartGameText");
-        Read_GameData("InfiniteModeData");
-        Read_GameData("MultiModeData");
-        Read_GameData("SkillData");
-        Read_GameData("GameText");
+        Read_GameData("stagemappos");
+        Read_GameData("startgametext");
+        Read_GameData("infinitemodedata");
+        Read_GameData("multimodedata");
+        Read_GameData("skilldata");
+        Read_GameData("gametext");
     }
 
     public void InitGamedata()
@@ -174,9 +173,8 @@ public class VT_GameData : MonoSingleton<VT_GameData>
 
         if (txtTemp == null)
         {
-#if !IS_RELEASE
             Debug.LogError(" Read Text Data Error [" + strResName + "]");
-#endif
+            return new List<List<string>>();
         }
 
         string strTemp = txtTemp.ToString();

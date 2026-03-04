@@ -80,7 +80,7 @@ public void DataLoadToMap()
 
     public void DataLoadToObjectCnt()
     {
-        List<Hashtable> ObjectCntData = VT_GameData.instance.GetGameData(string.Format("select * from ObjectCnt"));
+        List<Hashtable> ObjectCntData = VT_GameData.instance.GetGameData(string.Format("select * from objectcnt"));
         int temp_count = ObjectCntData.Count;
 
         for (int i = 0; i < temp_count; i++)
@@ -424,7 +424,7 @@ public void DataLoadToMap()
 
     public void DataLoadToStageMapPos()
     {
-        List<Hashtable> StageMapPosData = VT_GameData.instance.GetGameData(string.Format("select * from StageMapPos"));
+        List<Hashtable> StageMapPosData = VT_GameData.instance.GetGameData(string.Format("select * from stagemappos"));
         int temp_count = StageMapPosData.Count;
 
         for (int i = 0; i < temp_count; i++)
@@ -469,7 +469,7 @@ public void DataLoadToMap()
 
     public void DataLoadToStartGameText()
     {
-        List<Hashtable> StartGameTextData = VT_GameData.instance.GetGameData(string.Format("select * from StartGameText"));
+        List<Hashtable> StartGameTextData = VT_GameData.instance.GetGameData(string.Format("select * from startgametext"));
         int temp_count = StartGameTextData.Count;
 
         for (int i = 0; i < temp_count; i++)
@@ -521,7 +521,7 @@ public void DataLoadToMap()
 
     public void DataLoadToInfiniteModeData()
     {
-        List<Hashtable> InfiniteModeData = VT_GameData.instance.GetGameData(string.Format("select * from InfiniteModeData"));
+        List<Hashtable> InfiniteModeData = VT_GameData.instance.GetGameData(string.Format("select * from infinitemodedata"));
         int temp_count = InfiniteModeData.Count;
 
         for (int i = 0; i < temp_count; i++)
@@ -543,7 +543,7 @@ public void DataLoadToMap()
 
     public void DataLoadToSkillData()
     {
-        List<Hashtable> InfiniteModeData = VT_GameData.instance.GetGameData(string.Format("select * from SkillData"));
+        List<Hashtable> InfiniteModeData = VT_GameData.instance.GetGameData(string.Format("select * from skilldata"));
         int temp_count = InfiniteModeData.Count;
 
         int tempindex = 0;
@@ -630,7 +630,7 @@ public void DataLoadToMap()
 
     public void DataLoadToGameText()
     {
-        List<Hashtable> GameTextData = VT_GameData.instance.GetGameData(string.Format("select * from GameText"));
+        List<Hashtable> GameTextData = VT_GameData.instance.GetGameData(string.Format("select * from gametext"));
         int temp_count = GameTextData.Count;
 
         for (int i = 0; i < temp_count; i++)
@@ -764,7 +764,7 @@ public void DataLoadToMap()
 
     public void DataLoadToMultiModeData()
     {
-        List<Hashtable> multimodedata = VT_GameData.instance.GetGameData(string.Format("select * from MultiModeData"));
+        List<Hashtable> multimodedata = VT_GameData.instance.GetGameData(string.Format("select * from multimodedata"));
         int temp_count = multimodedata.Count;
 
         List<int> tempmultiModeData1 = new List<int>();

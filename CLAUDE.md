@@ -224,9 +224,29 @@ public enum GameOverType { CAUSE_OIL, CAUSE_TIME, CAUSE_DESTORY, SUCCESS_GAME }
 
 ## 10. 참고 문서
 
-```
-docs/기획문서.md       → 게임 시스템 전반 (실제 구현 기반)
-docs/개발문서.md       → 클라이언트/서버 아키텍처
-docs/아트문서.md       → 아트 리소스 구조
-docs/레벨디자인문서.md → 100스테이지 레벨디자인 분석
-```
+| 파일 | 내용 | 참조 시점 |
+|------|------|-----------|
+| `docs/GameDesign.md` | 게임 모드, 차량/아이템/스킬/장애물 시스템, 씬 흐름, 현지화 | 게임 로직·밸런스 관련 코딩 시 |
+| `docs/Client.md` | 클라이언트 아키텍처, 스크립트 폴더 구조, Photon 구조, 씬 목록, 빌드 설정 | 새 시스템 추가·네트워크·씬 구조 작업 시 |
+| `docs/Art.md` | 아트 리소스 폴더 구조, 프리팹 경로, 이펙트·셰이더·UI 아틀라스 위치 | 프리팹·리소스 경로 확인, 아트 연동 작업 시 |
+| `docs/LevelDesign.md` | 100스테이지 파라미터 분석, 난이도 곡선, 무한/멀티 모드 시퀀스 | stage.txt 수정, 밸런스 조정, 스테이지 시스템 작업 시 |
+| `docs/BuildTest.md` | 빌드 전 테스트 체크리스트 | 빌드 전 테스트 시 |
+
+### 문서 활용 가이드
+
+**게임 로직 수정 시** → `docs/GameDesign.md`
+- 스킬 수치 변경, 아이템 추가, 게임오버 조건 변경 등
+- enum 목록 확인 (`GameMode`, `Item`, `SKILLTYPE` 등)
+
+**새 스크립트·씬 추가 시** → `docs/Client.md`
+- 어느 폴더에 넣을지, 기존 씬 목록, 매니저 역할 확인
+- Photon RPC 추가 시 프로토콜 구조 확인
+
+**Resources.Load 경로 확인 시** → `docs/Art.md`
+- 프리팹, 아틀라스, 폰트 경로 (`Assets/Resources/` 하위 구조)
+
+**stage.txt / 데이터 파일 수정 시** → `docs/LevelDesign.md`
+- 각 파라미터(mapindex, carpassive, itemprob 등)의 의미와 범위 확인
+
+**빌드 전** → `docs/BuildTest.md`
+- 체크리스트 순서대로 테스트 후 빌드
