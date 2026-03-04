@@ -38,6 +38,7 @@ public class OptionPage : CPage
 
     public GameObject _BgmBtn;
     public GameObject _EffectBtn;
+    public GameObject _ControlModeBtn;
     public GameObject _RankBtn;
     public GameObject _FacebookBtn;
     public GameObject _TutorialBtn;
@@ -265,6 +266,15 @@ public class OptionPage : CPage
             ResetImgChange(_EffectBtn, "btn_sett_efsound_on");
         else
             ResetImgChange(_EffectBtn, "btn_sett_efsound_off");
+
+        if (_ControlModeBtn != null)
+        {
+            UISprite spr = _ControlModeBtn.GetComponent<UISprite>();
+            if (LocalDatabase.instance._IsControlMode == 1)
+                spr.color = Color.white;   // 버튼 모드: 기본 색
+            else
+                spr.color = new Color(1f, 0.4f, 0.4f);  // 조이스틱 모드: 붉은 색으로 표시
+        }
     }
 
     void ResetImgChange(GameObject obj, string texturename)
@@ -291,6 +301,16 @@ public class OptionPage : CPage
             LocalDatabase.instance.IsOnEFM = 2;
         else
             LocalDatabase.instance.IsOnEFM = 1;
+
+        RefreshOptionPage();
+    }
+
+    public void ClickControlModeBtn()
+    {
+        if (LocalDatabase.instance._IsControlMode == 1)
+            LocalDatabase.instance.IsControlMode = 2;
+        else
+            LocalDatabase.instance.IsControlMode = 1;
 
         RefreshOptionPage();
     }

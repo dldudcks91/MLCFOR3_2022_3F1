@@ -179,7 +179,50 @@ public enum GameOverType { CAUSE_OIL, CAUSE_TIME, CAUSE_DESTORY, SUCCESS_GAME }
 
 ---
 
-## 9. 참고 문서
+## 9. 코딩 작업 흐름
+
+### 1단계 — 사전 조사 (코드 작성 전)
+1. **수정할 파일을 먼저 읽는다** — 특히 대형 파일(MainMenu.cs 67KB, GameManager.cs 등)은 관련 함수 주변 전체 맥락 파악 후 수정
+2. **기존 패턴을 찾아 따른다** — 새 기능 추가 시 유사 기능의 구현 방식을 먼저 확인
+   - 설정 저장 → LocalDatabase의 BGM/EFM 패턴 (`_IsOnBGM`, `IsOnBGM` 프로퍼티, `InitData()` 양쪽 블록)
+   - 게임 상태 플래그 → GameManager의 `_Is*` bool 패턴
+3. **호출 체인을 추적한다** — 어디서 시작해서 어디서 끝나는지 파악
+   예: `StartStage()` → `GameStartForVoice()` → `GameStart()` → `_IsGamePlaying = true`
+
+### 2단계 — 구현 규칙
+0. 애매하거나 여러가지 방식이 있을떄는 어떤방식으로 만들지 나에게 물어본다.
+  - 각 방식의 장단점을 표기, 추천방식 또한 표기한다.
+1. **새 `public` 필드는 반드시 null 가드 추가** — Inspector 미할당 시 `UnassignedReferenceException` 방지
+   ```csharp
+   if (_newField != null) { ... }
+   ```
+2. **핵심 상태 변경(`_IsGamePlaying = true` 등) 앞에 새 코드를 삽입할 때는 try-catch로 감싼다**
+   — 예외 발생 시 게임 상태 꼬임 방지
+3. **UI는 NGUI** — UISprite, UILabel, TweenScale 등 사용 (uGUI의 Image, Text 아님)
+4. **신규 설정 저장은 LocalDatabase + EncryptedPlayerPrefs 패턴**
+
+### 3단계 — Unity 에디터 작업 (코드 변경 후 필수)
+| 항목 | 작업 |
+|------|------|
+| 새 `public` 필드 | Inspector에서 반드시 할당 |
+| 새 버튼 핸들러 | OnClick에 메서드 연결 |
+| 새 GameObject 참조 | 씬에서 드래그&드롭 할당 |
+
+### 4단계 — 테스트 순서
+| 순서 | 환경 | 방법 |
+|------|------|------|
+| 1 | Unity Editor Play Mode | 기본 동작 확인 |
+| 2 | Android Development Build | 디바이스 실기 확인 |
+| 3 | adb logcat | `adb logcat -s Unity` 로 예외/로그 확인 |
+
+### 에디터 ↔ 빌드 차이 주의점
+- **Mono(에디터) vs IL2CPP(빌드)**: 초기화 순서, 리플렉션 동작 다를 수 있음
+- 에디터에서 정상인데 빌드에서 멈추면 → `Debug.LogError("[태그] ...")` 추가 후 재빌드 → `adb logcat`으로 정확한 원인 확인
+- 새 기능 추가 후 빌드 테스트는 **Development Build 체크** 필수
+
+---
+
+## 10. 참고 문서
 
 ```
 docs/기획문서.md       → 게임 시스템 전반 (실제 구현 기반)

@@ -26,6 +26,17 @@ public class LocalDatabase : MonoSingleton<LocalDatabase>
         }
     }
 
+    public int _IsControlMode = 1;  // 1 = 버튼, 2 = 조이스틱
+    public int IsControlMode
+    {
+        get { return _IsControlMode; }
+        set
+        {
+            _IsControlMode = value;
+            SaveData_TypeInt("IsControlMode", _IsControlMode);
+        }
+    }
+
     public int _IsOnPrologue = 1;
     public int IsOnPrologue
     {
@@ -138,6 +149,7 @@ public class LocalDatabase : MonoSingleton<LocalDatabase>
 
             SaveData_TypeInt("IsBGM", 1);
             SaveData_TypeInt("IsEFM", 1);
+            SaveData_TypeInt("IsControlMode", 1);
             SaveData_TypeInt("IsPrologue", 1);
             SaveData_TypeInt("IsOnTutorialBasic", 1);
             SaveData_TypeInt("IsOnTutorialRestore", 1);
@@ -205,6 +217,7 @@ public class LocalDatabase : MonoSingleton<LocalDatabase>
 
             _IsOnBGM = LoadData_TypeInt("IsBGM");
             _IsOnEFM = LoadData_TypeInt("IsEFM");
+            _IsControlMode = LoadData_TypeInt("IsControlMode");
             _IsOnPrologue = LoadData_TypeInt("IsPrologue");
             _IsOnTutorialBasic = LoadData_TypeInt("IsOnTutorialBasic");
             _IsOnTutorialRestore = LoadData_TypeInt("IsOnTutorialRestore");
